@@ -392,7 +392,7 @@ function renderFooter() {
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-12 border-b border-white/10">
           <div>
             <h4 class="font-headline text-xs font-bold uppercase tracking-widest text-cyan-400 mb-6 flex items-center gap-2">
-              <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>
+              <span class="w-1.5 h-1.5 rounded bg-cyan-400"></span>
               Precision Products
             </h4>
             <ul class="flex flex-col gap-2.5">
@@ -411,7 +411,7 @@ function renderFooter() {
 
           <div>
             <h4 class="font-headline text-xs font-bold uppercase tracking-widest text-cyan-400 mb-6 flex items-center gap-2">
-              <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>
+              <span class="w-1.5 h-1.5 rounded bg-cyan-400"></span>
               Turnkey Services
             </h4>
             <ul class="flex flex-col gap-3">
@@ -430,7 +430,7 @@ function renderFooter() {
 
           <div>
             <h4 class="font-headline text-xs font-bold uppercase tracking-widest text-cyan-400 mb-6 flex items-center gap-2">
-              <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>
+              <span class="w-1.5 h-1.5 rounded bg-cyan-400"></span>
               Company &amp; Insights
             </h4>
             <ul class="flex flex-col gap-3">
@@ -446,7 +446,7 @@ function renderFooter() {
           <div class="flex flex-col gap-6">
             <div>
               <h4 class="font-headline text-xs font-bold uppercase tracking-widest text-cyan-400 mb-2 flex items-center gap-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>
+                <span class="w-1.5 h-1.5 rounded bg-cyan-400"></span>
                 Pune Headquarters &amp; Factory
               </h4>
               <p class="font-body text-xs text-slate-300 leading-relaxed">
@@ -455,7 +455,7 @@ function renderFooter() {
             </div>
             <div>
               <h4 class="font-headline text-xs font-bold uppercase tracking-widest text-cyan-400 mb-2 flex items-center gap-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>
+                <span class="w-1.5 h-1.5 rounded bg-cyan-400"></span>
                 Regional Engineering Hubs
               </h4>
               <p class="font-body text-xs text-slate-300 leading-relaxed flex flex-wrap gap-x-2.5 gap-y-1">
@@ -469,7 +469,7 @@ function renderFooter() {
             </div>
             <div class="space-y-2.5">
               <h4 class="font-headline text-xs font-bold uppercase tracking-widest text-cyan-400 mb-2 flex items-center gap-2">
-                <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>
+                <span class="w-1.5 h-1.5 rounded bg-cyan-400"></span>
                 Technical Contact
               </h4>
               <a href="tel:+918530753091" class="flex items-center gap-2.5 text-sm text-cyan-300 font-bold hover:text-white transition-all group py-1" aria-label="Call Fludio technical engineering">
@@ -635,25 +635,25 @@ function renderProductMediaGallery(p) {
         <!-- Top Floating Badges -->
         <div class="absolute top-3 inset-x-3 flex items-center justify-between pointer-events-none z-10">
           <div class="flex items-center gap-1.5 flex-wrap">
-            <span class="bg-slate-900/85 backdrop-blur-md text-cyan-300 border border-cyan-500/30 text-[11px] font-semibold px-2.5 py-1 rounded-full shadow-sm flex items-center gap-1.5">
+            <span class="bg-slate-900/85 backdrop-blur-md text-cyan-300 border border-cyan-500/30 text-[11px] font-semibold px-2.5 py-1 rounded-md shadow-sm flex items-center gap-1.5">
               <svg class="w-3.5 h-3.5 text-cyan-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
               Factory Verified Media
             </span>
-            <span id="active-media-type-${safeId}" class="bg-cyan-700/90 backdrop-blur-md text-white text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider shadow-sm">
+            <span id="active-media-type-${safeId}" class="bg-cyan-700/90 backdrop-blur-md text-white text-[10px] font-bold px-2 py-0.5 rounded-md uppercase tracking-wider shadow-sm">
               ${firstMedia.type === 'video' ? 'HD Video' : 'Photo'}
             </span>
           </div>
-          <span id="active-media-counter-${safeId}" class="bg-slate-900/85 backdrop-blur-md text-white text-xs font-mono font-bold px-2.5 py-1 rounded-full border border-white/10 shadow-sm">
+          <span id="active-media-counter-${safeId}" class="bg-slate-900/85 backdrop-blur-md text-white text-xs font-mono font-bold px-2.5 py-1 rounded-md border border-white/10 shadow-sm">
             1 / ${mediaList.length}
           </span>
         </div>
 
         <!-- Left / Right Slider Navigation Controls -->
         ${mediaList.length > 1 ? `
-        <button id="slider-prev-btn-${safeId}" type="button" aria-label="Previous Media" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-slate-800 shadow-md border border-slate-200/80 flex items-center justify-center transition-all opacity-85 group-hover:opacity-100 hover:scale-105 active:scale-95 focus:outline-none z-20 cursor-pointer">
+        <button id="slider-prev-btn-${safeId}" type="button" aria-label="Previous Media" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-lg bg-white/90 hover:bg-white text-slate-800 shadow-md border border-slate-200/80 flex items-center justify-center transition-all opacity-85 group-hover:opacity-100 hover:scale-105 active:scale-95 focus:outline-none z-20 cursor-pointer">
           <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
         </button>
-        <button id="slider-next-btn-${safeId}" type="button" aria-label="Next Media" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-slate-800 shadow-md border border-slate-200/80 flex items-center justify-center transition-all opacity-85 group-hover:opacity-100 hover:scale-105 active:scale-95 focus:outline-none z-20 cursor-pointer">
+        <button id="slider-next-btn-${safeId}" type="button" aria-label="Next Media" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-lg bg-white/90 hover:bg-white text-slate-800 shadow-md border border-slate-200/80 flex items-center justify-center transition-all opacity-85 group-hover:opacity-100 hover:scale-105 active:scale-95 focus:outline-none z-20 cursor-pointer">
           <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
         </button>
         ` : ''}
@@ -673,7 +673,7 @@ function renderProductMediaGallery(p) {
               <svg class="w-3.5 h-3.5 text-cyan-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
               Real Available Media
             </span>
-            <span class="text-[11px] bg-cyan-50 text-cyan-800 border border-cyan-200 px-2 py-0.5 rounded-full font-semibold">
+            <span class="text-[11px] bg-cyan-50 text-cyan-800 border border-cyan-200 px-2 py-0.5 rounded-md font-semibold">
               ${mediaList.length} Items &bull; ${photoCount} Photos, ${videoCount} Videos
             </span>
           </div>
@@ -687,7 +687,7 @@ function renderProductMediaGallery(p) {
               ${m.type === 'video' ? `
                 <video src="${m.src}#t=0.5" preload="metadata" muted playsinline class="w-full h-full object-cover pointer-events-none bg-slate-900"></video>
                 <span class="absolute inset-0 bg-slate-950/40 flex items-center justify-center pointer-events-none">
-                  <span class="w-6 h-6 rounded-full bg-cyan-600 text-white flex items-center justify-center shadow-xs">
+                  <span class="w-6 h-6 rounded-md bg-cyan-600 text-white flex items-center justify-center shadow-xs">
                     <svg class="w-3.5 h-3.5 fill-current ml-0.5" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
                   </span>
                 </span>
@@ -1051,7 +1051,7 @@ ${JSON.stringify(schemas, null, 2)}
 
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
           <div class="space-y-6">
-            <div class="inline-block bg-cyan-100 text-cyan-800 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
+            <div class="inline-block bg-cyan-100 text-cyan-800 px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider">
               ${escapeHtml(p.category)} &bull; Turnkey Manufacturing
             </div>
             <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight">
@@ -1348,7 +1348,7 @@ ${JSON.stringify(schemas, null, 2)}
         </nav>
 
         <header class="mb-8">
-          <span class="bg-cyan-100 text-cyan-800 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+          <span class="bg-cyan-100 text-cyan-800 text-xs font-bold px-3 py-1 rounded-lg uppercase tracking-wider">
             ${escapeHtml(b.category)} &bull; ${escapeHtml(b.readTime)}
           </span>
           <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-4 leading-tight">
@@ -1596,7 +1596,7 @@ ${JSON.stringify(schemas, null, 2)}
         </nav>
 
         <header class="max-w-3xl mb-12">
-          <span class="bg-cyan-100 text-cyan-800 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+          <span class="bg-cyan-100 text-cyan-800 text-xs font-bold px-3 py-1 rounded-lg uppercase tracking-wider">
             Regional Engineering Hub &bull; ${escapeHtml(hub.city)}
           </span>
           <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-4 leading-tight">
@@ -1858,15 +1858,15 @@ ${JSON.stringify(schemas, null, 2)}
 
         ${hub.path === 'fountain-engineering-blog' ? `
         <div class="flex items-center justify-center flex-wrap gap-2 mb-12">
-          <span class="px-4.5 py-2 rounded-full font-headline text-xs font-bold bg-slate-900 text-white shadow-sm">All (${blogs.length})</span>
-          <span class="px-4.5 py-2 rounded-full font-headline text-xs font-bold bg-white border border-slate-200 text-slate-600">Hydraulic Engineering (${blogs.filter(b=>b.category==='Hydraulic Engineering').length})</span>
-          <span class="px-4.5 py-2 rounded-full font-headline text-xs font-bold bg-white border border-slate-200 text-slate-600">Public Plazas & Commercial (${blogs.filter(b=>b.category==='Public Plazas & Commercial').length})</span>
-          <span class="px-4.5 py-2 rounded-full font-headline text-xs font-bold bg-white border border-slate-200 text-slate-600">Automation & Controls (${blogs.filter(b=>b.category==='Automation & Controls').length})</span>
-          <span class="px-4.5 py-2 rounded-full font-headline text-xs font-bold bg-white border border-slate-200 text-slate-600">Sustainable Water Systems (${blogs.filter(b=>b.category==='Sustainable Water Systems').length})</span>
-          <span class="px-4.5 py-2 rounded-full font-headline text-xs font-bold bg-white border border-slate-200 text-slate-600">Architectural Design (${blogs.filter(b=>b.category==='Architectural Design').length})</span>
-          <span class="px-4.5 py-2 rounded-full font-headline text-xs font-bold bg-white border border-slate-200 text-slate-600">Municipal Infrastructure (${blogs.filter(b=>b.category==='Municipal Infrastructure').length})</span>
-          <span class="px-4.5 py-2 rounded-full font-headline text-xs font-bold bg-white border border-slate-200 text-slate-600">Luxury Hospitality (${blogs.filter(b=>b.category==='Luxury Hospitality').length})</span>
-          <span class="px-4.5 py-2 rounded-full font-headline text-xs font-bold bg-white border border-slate-200 text-slate-600">Lighting & Electrical Guides (${blogs.filter(b=>b.category==='Lighting & Electrical Guides').length})</span>
+          <span class="px-4.5 py-2 rounded-lg font-headline text-xs font-bold bg-slate-900 text-white shadow-sm">All (${blogs.length})</span>
+          <span class="px-4.5 py-2 rounded-lg font-headline text-xs font-bold bg-white border border-slate-200 text-slate-600">Hydraulic Engineering (${blogs.filter(b=>b.category==='Hydraulic Engineering').length})</span>
+          <span class="px-4.5 py-2 rounded-lg font-headline text-xs font-bold bg-white border border-slate-200 text-slate-600">Public Plazas & Commercial (${blogs.filter(b=>b.category==='Public Plazas & Commercial').length})</span>
+          <span class="px-4.5 py-2 rounded-lg font-headline text-xs font-bold bg-white border border-slate-200 text-slate-600">Automation & Controls (${blogs.filter(b=>b.category==='Automation & Controls').length})</span>
+          <span class="px-4.5 py-2 rounded-lg font-headline text-xs font-bold bg-white border border-slate-200 text-slate-600">Sustainable Water Systems (${blogs.filter(b=>b.category==='Sustainable Water Systems').length})</span>
+          <span class="px-4.5 py-2 rounded-lg font-headline text-xs font-bold bg-white border border-slate-200 text-slate-600">Architectural Design (${blogs.filter(b=>b.category==='Architectural Design').length})</span>
+          <span class="px-4.5 py-2 rounded-lg font-headline text-xs font-bold bg-white border border-slate-200 text-slate-600">Municipal Infrastructure (${blogs.filter(b=>b.category==='Municipal Infrastructure').length})</span>
+          <span class="px-4.5 py-2 rounded-lg font-headline text-xs font-bold bg-white border border-slate-200 text-slate-600">Luxury Hospitality (${blogs.filter(b=>b.category==='Luxury Hospitality').length})</span>
+          <span class="px-4.5 py-2 rounded-lg font-headline text-xs font-bold bg-white border border-slate-200 text-slate-600">Lighting & Electrical Guides (${blogs.filter(b=>b.category==='Lighting & Electrical Guides').length})</span>
         </div>
         ` : ''}
 
@@ -1904,17 +1904,17 @@ ${JSON.stringify(schemas, null, 2)}
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
             <div>
               <div class="flex items-center gap-2 mb-1.5">
-                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                <span class="w-2 h-2 rounded bg-emerald-500 animate-pulse"></span>
                 <span class="text-xs font-bold uppercase tracking-wider text-cyan-800">Live Client Feedback</span>
               </div>
               <h3 class="text-xl font-extrabold text-slate-900">Google Reviews Scrolling Showcase</h3>
               <p class="text-xs text-slate-500 mt-1">Hover over any card to pause auto-scrolling and read full review.</p>
             </div>
             <div class="flex items-center gap-2.5">
-              <button id="hub-carousel-prev" aria-label="Previous review" class="w-9 h-9 rounded-full border border-slate-300 bg-white hover:bg-slate-100 text-slate-700 flex items-center justify-center transition-all shadow-xs cursor-pointer">
+              <button id="hub-carousel-prev" aria-label="Previous review" class="w-9 h-9 rounded-lg border border-slate-300 bg-white hover:bg-slate-100 text-slate-700 flex items-center justify-center transition-all shadow-xs cursor-pointer">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"/></svg>
               </button>
-              <button id="hub-carousel-next" aria-label="Next review" class="w-9 h-9 rounded-full border border-slate-300 bg-white hover:bg-slate-100 text-slate-700 flex items-center justify-center transition-all shadow-xs cursor-pointer">
+              <button id="hub-carousel-next" aria-label="Next review" class="w-9 h-9 rounded-lg border border-slate-300 bg-white hover:bg-slate-100 text-slate-700 flex items-center justify-center transition-all shadow-xs cursor-pointer">
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
               </button>
             </div>
@@ -1943,7 +1943,7 @@ ${JSON.stringify(schemas, null, 2)}
                   </div>
                   <div class="pt-3 border-t border-slate-100 flex items-center justify-between">
                     <div class="flex items-center gap-2.5">
-                      <div class="w-9 h-9 rounded-full bg-cyan-600 text-white font-bold text-xs flex items-center justify-center shrink-0">
+                      <div class="w-9 h-9 rounded-lg bg-cyan-600 text-white font-bold text-xs flex items-center justify-center shrink-0">
                         ${escapeHtml(r.avatarText)}
                       </div>
                       <div>
@@ -2000,7 +2000,7 @@ ${JSON.stringify(schemas, null, 2)}
             for (let i = 0; i <= maxIdx; i++) {
               const dot = document.createElement('button');
               dot.setAttribute('aria-label', 'Go to slide ' + (i + 1));
-              dot.className = 'w-2.5 h-2.5 rounded-full transition-all cursor-pointer ' + 
+              dot.className = 'w-2.5 h-2.5 rounded transition-all cursor-pointer ' + 
                 (i === currentIndex ? 'bg-cyan-600 w-6' : 'bg-slate-300 hover:bg-slate-400');
               dot.addEventListener('click', function() {
                 currentIndex = i;
@@ -2099,7 +2099,7 @@ ${JSON.stringify(schemas, null, 2)}
               </div>
               <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
                 <div class="flex items-center gap-3">
-                  <div class="w-10 h-10 rounded-full bg-cyan-600 text-white font-bold text-xs flex items-center justify-center shrink-0">
+                  <div class="w-10 h-10 rounded-lg bg-cyan-600 text-white font-bold text-xs flex items-center justify-center shrink-0">
                     ${escapeHtml(r.avatarText)}
                   </div>
                   <div>

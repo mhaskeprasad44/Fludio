@@ -24,13 +24,13 @@ function renderStaticCardSlider(images, altText, badgeHtml, heightClass = 'h-48'
       <img src="${first}" alt="${escapeHtml(altText)}" class="fludio-card-img w-full h-full object-cover transition-transform duration-500 hover:scale-105" width="400" height="200" loading="lazy" />
       ${badgeHtml || ''}
       ${count > 1 ? `
-        <span class="fludio-card-counter absolute top-3 right-3 bg-slate-900/85 backdrop-blur-md text-white text-[10px] font-mono font-bold px-2 py-0.5 rounded-full border border-white/15 z-10 pointer-events-none">
+        <span class="fludio-card-counter absolute top-3 right-3 bg-slate-900/85 backdrop-blur-md text-white text-[10px] font-mono font-bold px-2 py-0.5 rounded-md border border-white/15 z-10 pointer-events-none">
           1/${count}${vidCount > 0 ? ` • ${vidCount}V` : ''}
         </span>
-        <button type="button" class="fludio-card-prev absolute left-2 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-white/90 hover:bg-white text-slate-900 shadow-md flex items-center justify-center z-20 cursor-pointer" aria-label="Previous photo">
+        <button type="button" class="fludio-card-prev absolute left-2 top-1/2 -translate-y-1/2 w-7 h-7 rounded-md bg-white/90 hover:bg-white text-slate-900 shadow-md flex items-center justify-center z-20 cursor-pointer" aria-label="Previous photo">
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 18l-6-6 6-6"/></svg>
         </button>
-        <button type="button" class="fludio-card-next absolute right-2 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-white/90 hover:bg-white text-slate-900 shadow-md flex items-center justify-center z-20 cursor-pointer" aria-label="Next photo">
+        <button type="button" class="fludio-card-next absolute right-2 top-1/2 -translate-y-1/2 w-7 h-7 rounded-md bg-white/90 hover:bg-white text-slate-900 shadow-md flex items-center justify-center z-20 cursor-pointer" aria-label="Next photo">
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 18l6-6-6-6"/></svg>
         </button>
       ` : ''}
@@ -146,7 +146,7 @@ function renderEngineeringCertifications() {
           <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Every component manufactured at our Pune works undergoes rigorous testing before site dispatch.</p>
         </div>
         <div class="flex items-center gap-2">
-          <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+          <span class="w-2.5 h-2.5 rounded bg-emerald-500 animate-pulse"></span>
           <span class="text-xs font-bold text-slate-700">100% Quality Inspected</span>
         </div>
       </div>
@@ -191,7 +191,7 @@ function renderServicesHubContent() {
       <!-- 5-Phase Turnkey EPC Engineering Workflow -->
       <section class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-10 shadow-sm">
         <div class="text-center max-w-3xl mx-auto mb-12">
-          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-50 border border-cyan-200 text-cyan-800 text-xs font-bold uppercase tracking-wider mb-3">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-cyan-50 border border-cyan-200 text-cyan-800 text-xs font-bold uppercase tracking-wider mb-3">
             Structured Turnkey Project Delivery
           </span>
           <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Our 5-Stage Turnkey Engineering Process</h2>
@@ -380,7 +380,7 @@ function renderAboutHubContent() {
       <section class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-10 shadow-sm">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
           <div>
-            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-50 border border-cyan-200 text-cyan-800 text-xs font-bold uppercase tracking-wider mb-3">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-cyan-50 border border-cyan-200 text-cyan-800 text-xs font-bold uppercase tracking-wider mb-3">
               Pune Manufacturing Works
             </span>
             <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight mb-4">
@@ -478,19 +478,19 @@ function renderProjectsHubContent() {
     <div class="space-y-16">
       <!-- Project Filter Bar -->
       <div id="project-filter-bar" class="flex items-center justify-center flex-wrap gap-2.5 mb-10">
-        <button type="button" data-pfilter="all" class="proj-filter-btn px-5 py-2.5 rounded-full font-headline text-xs font-bold transition-all bg-slate-900 text-white shadow-sm cursor-pointer">
+        <button type="button" data-pfilter="all" class="proj-filter-btn px-5 py-2.5 rounded-lg font-headline text-xs font-bold transition-all bg-slate-900 text-white shadow-sm cursor-pointer">
           All Projects (${PROJECTS_DATA.length})
         </button>
-        <button type="button" data-pfilter="musical" class="proj-filter-btn px-5 py-2.5 rounded-full font-headline text-xs font-bold transition-all bg-white border border-slate-200 text-slate-700 hover:border-cyan-600 hover:text-cyan-600 cursor-pointer">
+        <button type="button" data-pfilter="musical" class="proj-filter-btn px-5 py-2.5 rounded-lg font-headline text-xs font-bold transition-all bg-white border border-slate-200 text-slate-700 hover:border-cyan-600 hover:text-cyan-600 cursor-pointer">
           Musical Fountains (${PROJECTS_DATA.filter(p => p.categories.includes('musical')).length})
         </button>
-        <button type="button" data-pfilter="static" class="proj-filter-btn px-5 py-2.5 rounded-full font-headline text-xs font-bold transition-all bg-white border border-slate-200 text-slate-700 hover:border-cyan-600 hover:text-cyan-600 cursor-pointer">
+        <button type="button" data-pfilter="static" class="proj-filter-btn px-5 py-2.5 rounded-lg font-headline text-xs font-bold transition-all bg-white border border-slate-200 text-slate-700 hover:border-cyan-600 hover:text-cyan-600 cursor-pointer">
           Static &amp; Architectural (${PROJECTS_DATA.filter(p => p.categories.includes('static') || p.categories.includes('architectural')).length})
         </button>
-        <button type="button" data-pfilter="commercial" class="proj-filter-btn px-5 py-2.5 rounded-full font-headline text-xs font-bold transition-all bg-white border border-slate-200 text-slate-700 hover:border-cyan-600 hover:text-cyan-600 cursor-pointer">
+        <button type="button" data-pfilter="commercial" class="proj-filter-btn px-5 py-2.5 rounded-lg font-headline text-xs font-bold transition-all bg-white border border-slate-200 text-slate-700 hover:border-cyan-600 hover:text-cyan-600 cursor-pointer">
           Commercial Plazas (${PROJECTS_DATA.filter(p => p.categories.includes('commercial')).length})
         </button>
-        <button type="button" data-pfilter="residential" class="proj-filter-btn px-5 py-2.5 rounded-full font-headline text-xs font-bold transition-all bg-white border border-slate-200 text-slate-700 hover:border-cyan-600 hover:text-cyan-600 cursor-pointer">
+        <button type="button" data-pfilter="residential" class="proj-filter-btn px-5 py-2.5 rounded-lg font-headline text-xs font-bold transition-all bg-white border border-slate-200 text-slate-700 hover:border-cyan-600 hover:text-cyan-600 cursor-pointer">
           Hospitality &amp; Estates (${PROJECTS_DATA.filter(p => p.categories.includes('residential')).length})
         </button>
       </div>
@@ -631,11 +631,11 @@ function renderFaqsHubContent() {
     <div class="space-y-12">
       <!-- FAQ Category Filter Bar -->
       <div id="faq-filter-bar" class="flex items-center justify-center flex-wrap gap-2 mb-10">
-        <button type="button" data-fcat="all" class="faq-filter-btn px-4 py-2 rounded-full font-headline text-xs font-bold transition-all bg-slate-900 text-white shadow-sm cursor-pointer">
+        <button type="button" data-fcat="all" class="faq-filter-btn px-4 py-2 rounded-lg font-headline text-xs font-bold transition-all bg-slate-900 text-white shadow-sm cursor-pointer">
           All Questions (${FAQS_DATA.length})
         </button>
         ${categories.map(c => `
-          <button type="button" data-fcat="${escapeHtml(c)}" class="faq-filter-btn px-4 py-2 rounded-full font-headline text-xs font-bold transition-all bg-white border border-slate-200 text-slate-700 hover:border-cyan-600 hover:text-cyan-600 cursor-pointer">
+          <button type="button" data-fcat="${escapeHtml(c)}" class="faq-filter-btn px-4 py-2 rounded-lg font-headline text-xs font-bold transition-all bg-white border border-slate-200 text-slate-700 hover:border-cyan-600 hover:text-cyan-600 cursor-pointer">
             ${escapeHtml(c)} (${FAQS_DATA.filter(f => f.category === c).length})
           </button>
         `).join('')}
@@ -647,7 +647,7 @@ function renderFaqsHubContent() {
           <details class="faq-item group bg-white border border-slate-200 rounded-xl p-6 shadow-xs open:shadow-md transition-all" data-category="${escapeHtml(f.category)}">
             <summary class="flex items-center justify-between gap-4 cursor-pointer list-none select-none font-bold text-slate-900 text-base sm:text-lg">
               <div class="flex items-start gap-3">
-                <span class="w-6 h-6 rounded-full bg-cyan-50 text-cyan-700 border border-cyan-200 text-xs font-mono font-bold flex items-center justify-center shrink-0 mt-0.5">
+                <span class="w-6 h-6 rounded-md bg-cyan-50 text-cyan-700 border border-cyan-200 text-xs font-mono font-bold flex items-center justify-center shrink-0 mt-0.5">
                   ${idx + 1}
                 </span>
                 <span>${escapeHtml(f.question)}</span>
@@ -855,19 +855,19 @@ function renderProductsHubContent(products, Fh, getNormalizedCategory) {
   return `
     <div>
       <div id="product-filter-bar" class="flex items-center justify-center flex-wrap gap-2.5 mb-10">
-        <button type="button" data-filter="all" class="prod-filter-btn px-5 py-2.5 rounded-full font-headline text-xs font-bold transition-all bg-slate-900 text-white shadow-sm cursor-pointer">
+        <button type="button" data-filter="all" class="prod-filter-btn px-5 py-2.5 rounded-lg font-headline text-xs font-bold transition-all bg-slate-900 text-white shadow-sm cursor-pointer">
           All Products (${products.length})
         </button>
-        <button type="button" data-filter="fountain" class="prod-filter-btn px-5 py-2.5 rounded-full font-headline text-xs font-bold transition-all bg-white border border-slate-200 text-slate-700 hover:border-cyan-600 hover:text-cyan-600 cursor-pointer">
+        <button type="button" data-filter="fountain" class="prod-filter-btn px-5 py-2.5 rounded-lg font-headline text-xs font-bold transition-all bg-white border border-slate-200 text-slate-700 hover:border-cyan-600 hover:text-cyan-600 cursor-pointer">
           Water Fountains (${products.filter(p=>getNormalizedCategory(p)==='fountain').length})
         </button>
-        <button type="button" data-filter="nozzles" class="prod-filter-btn px-5 py-2.5 rounded-full font-headline text-xs font-bold transition-all bg-white border border-slate-200 text-slate-700 hover:border-cyan-600 hover:text-cyan-600 cursor-pointer">
+        <button type="button" data-filter="nozzles" class="prod-filter-btn px-5 py-2.5 rounded-lg font-headline text-xs font-bold transition-all bg-white border border-slate-200 text-slate-700 hover:border-cyan-600 hover:text-cyan-600 cursor-pointer">
           Fountain Nozzles &amp; Jets (${products.filter(p=>getNormalizedCategory(p)==='nozzles').length})
         </button>
-        <button type="button" data-filter="lights" class="prod-filter-btn px-5 py-2.5 rounded-full font-headline text-xs font-bold transition-all bg-white border border-slate-200 text-slate-700 hover:border-cyan-600 hover:text-cyan-600 cursor-pointer">
+        <button type="button" data-filter="lights" class="prod-filter-btn px-5 py-2.5 rounded-lg font-headline text-xs font-bold transition-all bg-white border border-slate-200 text-slate-700 hover:border-cyan-600 hover:text-cyan-600 cursor-pointer">
           Underwater &amp; Landscape Lights (${products.filter(p=>getNormalizedCategory(p)==='lights').length})
         </button>
-        <button type="button" data-filter="accessories" class="prod-filter-btn px-5 py-2.5 rounded-full font-headline text-xs font-bold transition-all bg-white border border-slate-200 text-slate-700 hover:border-cyan-600 hover:text-cyan-600 cursor-pointer">
+        <button type="button" data-filter="accessories" class="prod-filter-btn px-5 py-2.5 rounded-lg font-headline text-xs font-bold transition-all bg-white border border-slate-200 text-slate-700 hover:border-cyan-600 hover:text-cyan-600 cursor-pointer">
           Hardware &amp; Control Accessories (${products.filter(p=>getNormalizedCategory(p)==='accessories').length})
         </button>
       </div>
@@ -884,7 +884,7 @@ function renderProductsHubContent(products, Fh, getNormalizedCategory) {
             if ((!m.type || m.type === 'image') && m.src && !imgs.includes(m.src)) imgs.push(m.src);
           }
           const vidCount = media.filter(m => m.type === 'video').length;
-          const badgeHtml = `<span class="absolute top-3 left-3 bg-slate-900/85 backdrop-blur-md text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider border border-white/10 shadow-xs z-10 pointer-events-none">${badgeLabel}</span>`;
+          const badgeHtml = `<span class="absolute top-3 left-3 bg-slate-900/85 backdrop-blur-md text-white text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider border border-white/10 shadow-xs z-10 pointer-events-none">${badgeLabel}</span>`;
           return `
             <div data-prod-cat="${normCat}" class="prod-catalog-card bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
               <div>
