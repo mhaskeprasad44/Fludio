@@ -765,10 +765,10 @@ function renderContactHubContent() {
 
             <div class="mt-6 pt-6 border-t border-slate-100 flex flex-col gap-3">
               <a href="https://wa.me/918530753091?text=Hi%20Fludio,%20I%20would%20like%20to%20discuss%20a%20water%20fountain%20project." target="_blank" rel="noopener noreferrer" class="w-full bg-cyan-600 hover:bg-cyan-700 text-white font-bold py-3 px-4 rounded-xl shadow-sm transition-all flex items-center justify-center gap-2 text-xs sm:text-sm">
-                <span>💬</span> WhatsApp Instant Chat
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> WhatsApp Instant Chat
               </a>
               <a href="https://share.google/dA2tME9tn7KujiqkO" target="_blank" rel="noopener noreferrer" class="w-full bg-white hover:bg-slate-50 border border-slate-300 text-slate-800 font-bold py-3 px-4 rounded-xl shadow-xs transition-all flex items-center justify-center gap-2 text-xs sm:text-sm">
-                <span>📍</span> Open Google Maps Location
+                <svg class="w-4 h-4 text-cyan-700 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Open Google Maps Location
               </a>
             </div>
           </div>
@@ -900,8 +900,8 @@ function renderProductsHubContent(products, Fh, getNormalizedCategory) {
                 <a href="/water-fountain-products/${s}" class="flex-1 bg-slate-50 hover:bg-cyan-600 hover:text-white text-slate-800 text-xs font-bold py-2.5 px-3 rounded-lg border border-slate-200 hover:border-cyan-600 transition-all flex items-center justify-center gap-1.5 shadow-2xs">
                   <span>Explore Specs &amp; Media</span> &rarr;
                 </a>
-                <a href="https://wa.me/918530753091?text=Hi%20Fludio,%20please%20share%20pricing%20and%20technical%20BOQ%20for%20${encodeURIComponent(p.title)}" target="_blank" rel="noopener noreferrer" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold py-2.5 px-3 rounded-lg transition-all whitespace-nowrap shadow-2xs" title="Quick Quote on WhatsApp">
-                  WhatsApp Quote
+                <a href="https://wa.me/918530753091?text=Hi%20Fludio,%20please%20share%20pricing%20and%20technical%20BOQ%20for%20${encodeURIComponent(p.title)}" target="_blank" rel="noopener noreferrer" class="bg-white hover:bg-primary border border-secondary text-primary hover:text-white text-xs font-bold py-2.5 px-3 rounded-lg transition-all whitespace-nowrap shadow-2xs inline-flex items-center gap-1.5" title="Quick Quote on WhatsApp">
+                  <svg class="w-3.5 h-3.5 text-secondary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Quote
                 </a>
               </div>
             </div>

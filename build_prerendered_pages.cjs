@@ -310,6 +310,13 @@ const SHARED_LOCAL_SCHEMA = {
   ]
 };
 
+const ICON_PHONE_LINE = `<svg class="w-4 h-4 text-cyan-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>`;
+const ICON_MSG_LINE = `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>`;
+const ICON_SHIELD_LINE = `<svg class="w-5 h-5 text-cyan-700 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>`;
+const ICON_PIN_LINE = `<svg class="w-5 h-5 text-cyan-700 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>`;
+const ICON_DOC_LINE = `<svg class="w-4 h-4 text-cyan-700 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>`;
+const ICON_CHECK_LINE = `<svg class="w-4 h-4 text-cyan-600 shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>`;
+
 function renderNav() {
   return `
     <header class="bg-white border-b border-slate-200 sticky top-0 z-50 shadow-sm">
@@ -331,7 +338,7 @@ function renderNav() {
           </nav>
           <div class="flex items-center gap-4">
             <a href="tel:+918530753091" class="hidden lg:flex items-center gap-2 text-sm font-semibold text-slate-800">
-              <span class="text-cyan-600">📞</span> +91 85307 53091
+              ${ICON_PHONE_LINE} +91 85307 53091
             </a>
             <a href="https://wa.me/918530753091?text=Hi%20Fludio%20Water%20Solutions,%20I%20would%20like%20to%20request%20a%20technical%20quote." target="_blank" rel="noopener noreferrer" class="bg-cyan-600 hover:bg-cyan-700 text-white px-5 py-2.5 rounded-lg text-sm font-semibold shadow-md transition-all">
               Request Quote
@@ -965,10 +972,10 @@ function writeProductPageHtml(p, outputSlug, canonicalSlug) {
   const advantagesHtml = p.advantages ? `
     <div class="mt-10 p-6 bg-cyan-50 border border-cyan-200 rounded-xl">
       <h3 class="text-lg font-bold text-cyan-950 mb-4 flex items-center gap-2">
-        <span>🛡️</span> Fludio Engineering Superiority
+        ${ICON_SHIELD_LINE} Fludio Engineering Superiority
       </h3>
       <ul class="space-y-2.5 text-sm text-cyan-900">
-        ${p.advantages.map(adv => `<li class="flex items-start gap-2"><span class="text-cyan-600 font-bold">✔</span><span>${escapeHtml(adv)}</span></li>`).join('')}
+        ${p.advantages.map(adv => `<li class="flex items-start gap-2">${ICON_CHECK_LINE}<span>${escapeHtml(adv)}</span></li>`).join('')}
       </ul>
     </div>
   ` : '';
@@ -976,7 +983,7 @@ function writeProductPageHtml(p, outputSlug, canonicalSlug) {
   const applicationsHtml = p.applications ? `
     <div class="mt-8 p-6 bg-white border border-slate-200 rounded-xl shadow-sm">
       <h3 class="text-lg font-bold text-slate-900 mb-4 flex items-center gap-2">
-        <span>📍</span> Recommended Architectural Applications
+        ${ICON_PIN_LINE} Recommended Architectural Applications
       </h3>
       <ul class="space-y-2 text-sm text-slate-700">
         ${p.applications.map(app => `<li class="flex items-start gap-2"><span class="text-cyan-600 font-bold">&bull;</span><span>${escapeHtml(app)}</span></li>`).join('')}
@@ -1072,12 +1079,12 @@ ${JSON.stringify(schemas, null, 2)}
 
             <div class="pt-4 flex flex-wrap gap-4">
               <a href="https://wa.me/918530753091?text=Hi%20Fludio,%20I%20am%20inquiring%20about%20${encodeURIComponent(p.title)}" target="_blank" rel="noopener noreferrer" class="bg-cyan-600 hover:bg-cyan-700 text-white font-semibold px-6 py-3 rounded-lg shadow-md transition-all flex items-center gap-2">
-                <span>💬</span> Inquire via WhatsApp
+                ${ICON_MSG_LINE} Inquire via WhatsApp
               </a>
               <a href="tel:+918530753091" class="border border-slate-300 hover:border-cyan-600 hover:text-cyan-600 text-slate-700 font-semibold px-6 py-3 rounded-lg transition-all flex items-center gap-2">
-                <span>📞</span> +91 85307 53091
+                ${ICON_PHONE_LINE} +91 85307 53091
               </a>
-              ${p.datasheetUrl ? `<a href="${p.datasheetUrl}" target="_blank" rel="noopener noreferrer" class="border border-cyan-600 text-cyan-800 hover:bg-cyan-50 font-semibold px-6 py-3 rounded-lg transition-all flex items-center gap-2"><span>📄</span> Technical Datasheet (PDF)</a>` : ''}
+              ${p.datasheetUrl ? `<a href="${p.datasheetUrl}" target="_blank" rel="noopener noreferrer" class="border border-cyan-600 text-cyan-800 hover:bg-cyan-50 font-semibold px-6 py-3 rounded-lg transition-all flex items-center gap-2">${ICON_DOC_LINE} Technical Datasheet (PDF)</a>` : ''}
             </div>
           </div>
 
@@ -1275,8 +1282,8 @@ blogs.forEach(b => {
         <a href="${normalizedCommUrl}" class="bg-cyan-600 hover:bg-cyan-700 text-white text-xs font-bold px-4 py-2 rounded-lg transition-all whitespace-nowrap">
           Explore Hardware
         </a>
-        <a href="https://wa.me/918530753091?text=Hi%20Fludio,%20I%20need%20pricing%20%26%20CAD%20for%20${encodeURIComponent(b.targetCommercialAnchor || b.title)}" target="_blank" rel="noopener noreferrer" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-4 py-2 rounded-lg transition-all whitespace-nowrap">
-          WhatsApp BOQ
+        <a href="https://wa.me/918530753091?text=Hi%20Fludio,%20I%20need%20pricing%20%26%20CAD%20for%20${encodeURIComponent(b.targetCommercialAnchor || b.title)}" target="_blank" rel="noopener noreferrer" class="bg-white hover:bg-primary border border-secondary text-primary hover:text-white text-xs font-bold px-4 py-2 rounded-lg transition-all whitespace-nowrap inline-flex items-center gap-1.5">
+          ${ICON_MSG_LINE.replace('w-4 h-4', 'w-3.5 h-3.5 text-secondary')} WhatsApp BOQ
         </a>
       </div>
     </div>
@@ -1600,10 +1607,10 @@ ${JSON.stringify(schemas, null, 2)}
           </p>
           <div class="mt-6 flex flex-wrap gap-4">
             <a href="https://wa.me/918530753091?text=Hi%20Fludio,%20I%20am%20inquiring%20about%20fountain%20engineering%20in%20${encodeURIComponent(hub.city)}" target="_blank" rel="noopener noreferrer" class="bg-cyan-600 hover:bg-cyan-700 text-white font-semibold px-6 py-3 rounded-lg shadow transition-all flex items-center gap-2">
-              <span>💬</span> WhatsApp Engineering Team
+              ${ICON_MSG_LINE} WhatsApp Engineering Team
             </a>
             <a href="tel:+918530753091" class="border border-slate-300 hover:border-cyan-600 hover:text-cyan-600 text-slate-700 font-semibold px-6 py-3 rounded-lg transition-all flex items-center gap-2">
-              <span>📞</span> +91 85307 53091
+              ${ICON_PHONE_LINE} +91 85307 53091
             </a>
           </div>
         </header>
@@ -1614,7 +1621,7 @@ ${JSON.stringify(schemas, null, 2)}
           <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
             ${hub.highlights.map(hl => `
               <div class="p-6 bg-white border border-slate-200 rounded-xl shadow-sm flex items-start gap-4">
-                <span class="text-cyan-600 text-xl font-bold mt-0.5">✔</span>
+                <svg class="w-5 h-5 text-cyan-600 shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
                 <p class="text-sm sm:text-base text-slate-800 font-medium leading-relaxed">${escapeHtml(hl)}</p>
               </div>
             `).join('')}
