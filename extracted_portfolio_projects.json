@@ -1,5 +1,94 @@
 [
   {
+    "id": "amenora-township-pune",
+    "title": "Amenora Township Musical & Manifold Complex",
+    "location": "Hadapsar, Pune, Maharashtra",
+    "description": "Comprehensive commercial fountain engineering and pump-manifold commissioning at Amenora Township featuring linear SS304L jet banks, high-head submersible pumps, and DMX512 RGBW water displays.",
+    "impact_title": "Scale & Systems",
+    "impact_value": "Multi-Bank SS Manifolds & DMX RGBW",
+    "imageUrl": "/images/realtime-products/fludio-amenora-township-pune-water-fountain-project-17.jpeg",
+    "categories": [
+      "musical",
+      "commercial"
+    ],
+    "gallery": [
+      "/images/realtime-products/fludio-amenora-township-pune-water-fountain-project-17.jpeg",
+      "/images/realtime-products/fludio-amenora-township-pune-water-fountain-project-01.jpeg",
+      "/images/realtime-products/fludio-amenora-township-pune-water-fountain-project-02.jpeg",
+      "/images/realtime-products/fludio-amenora-township-pune-water-fountain-project-03.jpeg",
+      "/images/realtime-products/fludio-amenora-township-pune-water-fountain-project-04.jpeg",
+      "/images/realtime-products/fludio-amenora-township-pune-water-fountain-project-05.jpeg",
+      "/images/realtime-products/fludio-amenora-township-pune-water-fountain-project-06.jpeg",
+      "/images/realtime-products/fludio-amenora-township-pune-water-fountain-project-07.jpeg",
+      "/images/realtime-products/fludio-amenora-township-pune-water-fountain-project-08.jpeg",
+      "/images/realtime-products/fludio-amenora-township-pune-water-fountain-project-09.jpeg",
+      "/images/realtime-products/fludio-amenora-township-pune-water-fountain-project-10.jpeg",
+      "/images/realtime-products/fludio-amenora-township-pune-water-fountain-project-11.jpeg",
+      "/images/realtime-products/fludio-amenora-township-pune-water-fountain-project-12.jpeg",
+      "/images/realtime-products/fludio-amenora-township-pune-water-fountain-project-13.jpeg",
+      "/images/realtime-products/fludio-amenora-township-pune-water-fountain-project-14.jpeg",
+      "/images/realtime-products/fludio-amenora-township-pune-water-fountain-project-15.jpeg",
+      "/images/realtime-products/fludio-amenora-township-pune-water-fountain-project-16.jpeg"
+    ]
+  },
+  {
+    "id": "pune-on-site-rigging",
+    "title": "Turnkey On-Site Ring Manifold & Pump Commissioning",
+    "location": "Pune & Mumbai Sites",
+    "description": "Behind-the-scenes site execution showing Fludio engineers assembling dual-ring SS304L nozzle manifolds, potting IP68 underwater LEDs, and pressure-testing commercial fountain basins.",
+    "impact_title": "Engineering Standard",
+    "impact_value": "TIG-Welded SS304L & IP68 Sealed",
+    "imageUrl": "/images/realtime-products/fludio-fountain-engineering-on-site-installation-pune-06.jpeg",
+    "categories": [
+      "musical",
+      "static",
+      "commercial"
+    ],
+    "gallery": [
+      "/images/realtime-products/fludio-fountain-engineering-on-site-installation-pune-06.jpeg",
+      "/images/realtime-products/fludio-fountain-engineering-on-site-installation-pune-01.jpeg",
+      "/images/realtime-products/fludio-fountain-engineering-on-site-installation-pune-02.jpeg",
+      "/images/realtime-products/fludio-fountain-engineering-on-site-installation-pune-03.jpeg",
+      "/images/realtime-products/fludio-fountain-engineering-on-site-installation-pune-04.jpeg",
+      "/images/realtime-products/fludio-fountain-engineering-on-site-installation-pune-05.jpeg",
+      "/images/realtime-products/fludio-fountain-engineering-on-site-installation-pune-07.jpeg",
+      "/images/realtime-products/fludio-fountain-engineering-on-site-installation-pune-08.jpeg",
+      "/images/realtime-products/fludio-fountain-engineering-on-site-installation-pune-09.jpeg",
+      "/images/realtime-products/fludio-fountain-engineering-on-site-installation-pune-10.jpeg",
+      "/images/realtime-products/fludio-fountain-engineering-on-site-installation-pune-11.jpeg"
+    ]
+  },
+  {
+    "id": "pan-india-installations-compendium",
+    "title": "PAN-India Commercial & Residential Fountain Compendium",
+    "location": "Across India (Townships, Plazas & Estates)",
+    "description": "Curated archive of commissioned Fludio fountain installations spanning residential cascading bowls, sheetfall water walls, aerated geyser colonnades, and hotel courtyard features.",
+    "impact_title": "Track Record",
+    "impact_value": "300+ Delivered Installations",
+    "imageUrl": "/images/realtime-products/fludio-completed-commercial-residential-fountain-installation-01.jpeg",
+    "categories": [
+      "static",
+      "commercial",
+      "residential"
+    ],
+    "gallery": [
+      "/images/realtime-products/fludio-completed-commercial-residential-fountain-installation-01.jpeg",
+      "/images/realtime-products/fludio-completed-commercial-residential-fountain-installation-02.jpeg",
+      "/images/realtime-products/fludio-completed-commercial-residential-fountain-installation-03.jpeg",
+      "/images/realtime-products/fludio-completed-commercial-residential-fountain-installation-04.jpeg",
+      "/images/realtime-products/fludio-completed-commercial-residential-fountain-installation-05.jpeg",
+      "/images/realtime-products/fludio-completed-commercial-residential-fountain-installation-06.jpeg",
+      "/images/realtime-products/fludio-completed-commercial-residential-fountain-installation-07.jpeg",
+      "/images/realtime-products/fludio-completed-commercial-residential-fountain-installation-08.jpeg",
+      "/images/realtime-products/fludio-completed-commercial-residential-fountain-installation-09.jpeg",
+      "/images/realtime-products/fludio-completed-commercial-residential-fountain-installation-10.jpeg",
+      "/images/realtime-products/fludio-completed-commercial-residential-fountain-installation-11.jpeg",
+      "/images/realtime-products/fludio-completed-commercial-residential-fountain-installation-12.jpeg",
+      "/images/realtime-products/fludio-completed-commercial-residential-fountain-installation-13.jpeg",
+      "/images/realtime-products/fludio-completed-commercial-residential-fountain-installation-14.jpeg"
+    ]
+  },
+  {
     "id": "metropol",
     "title": "Metropol Plaza Commercial Center",
     "location": "Mumbai, Maharashtra",

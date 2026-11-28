@@ -13,6 +13,59 @@ function escapeHtml(str) {
 
 const FAQS_DATA = JSON.parse(fs.readFileSync(path.join(__dirname, 'extracted_faqs.json'), 'utf8'));
 const PROJECTS_DATA = JSON.parse(fs.readFileSync(path.join(__dirname, 'extracted_portfolio_projects.json'), 'utf8'));
+const PRODUCT_MEDIA_HUB = JSON.parse(fs.readFileSync(path.join(__dirname, 'product_media_data.json'), 'utf8'));
+
+function renderStaticCardSlider(images, altText, badgeHtml, heightClass = 'h-48', vidCount = 0) {
+  const safeImages = (images && images.length > 0 ? images : []).filter(Boolean);
+  const first = safeImages[0] || '/images/fountain_underwater_light.jpg';
+  const count = safeImages.length;
+  return `
+    <div class="fludio-card-slider relative ${heightClass} overflow-hidden bg-slate-900 select-none" data-slides='${escapeHtml(JSON.stringify(safeImages))}' data-idx="0">
+      <img src="${first}" alt="${escapeHtml(altText)}" class="fludio-card-img w-full h-full object-cover transition-transform duration-500 hover:scale-105" width="400" height="200" loading="lazy" />
+      ${badgeHtml || ''}
+      ${count > 1 ? `
+        <span class="fludio-card-counter absolute top-3 right-3 bg-slate-900/85 backdrop-blur-md text-white text-[10px] font-mono font-bold px-2 py-0.5 rounded-full border border-white/15 z-10 pointer-events-none">
+          1/${count}${vidCount > 0 ? ` • ${vidCount}V` : ''}
+        </span>
+        <button type="button" class="fludio-card-prev absolute left-2 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-white/90 hover:bg-white text-slate-900 shadow-md flex items-center justify-center z-20 cursor-pointer" aria-label="Previous photo">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <button type="button" class="fludio-card-next absolute right-2 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-white/90 hover:bg-white text-slate-900 shadow-md flex items-center justify-center z-20 cursor-pointer" aria-label="Next photo">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 18l6-6-6-6"/></svg>
+        </button>
+      ` : ''}
+    </div>
+  `;
+}
+
+function getCardSliderInitScript() {
+  return `
+    <script>
+    (function(){
+      document.querySelectorAll('.fludio-card-slider').forEach(function(box){
+        var raw = box.getAttribute('data-slides');
+        if(!raw) return;
+        var slides = [];
+        try { slides = JSON.parse(raw); } catch(e) { return; }
+        if(!slides || slides.length < 2) return;
+        var img = box.querySelector('.fludio-card-img');
+        var counter = box.querySelector('.fludio-card-counter');
+        var suffix = counter && counter.textContent.indexOf('•') > -1 ? ' •' + counter.textContent.split('•')[1] : '';
+        function setSlide(n){
+          var idx = (n + slides.length) % slides.length;
+          box.setAttribute('data-idx', String(idx));
+          if(img) img.src = slides[idx];
+          if(counter) counter.textContent = (idx + 1) + '/' + slides.length + suffix;
+        }
+        var p = box.querySelector('.fludio-card-prev');
+        var nx = box.querySelector('.fludio-card-next');
+        if(p) p.addEventListener('click', function(e){ e.preventDefault(); e.stopPropagation(); setSlide(parseInt(box.getAttribute('data-idx')||'0',10)-1); });
+        if(nx) nx.addEventListener('click', function(e){ e.preventDefault(); e.stopPropagation(); setSlide(parseInt(box.getAttribute('data-idx')||'0',10)+1); });
+      });
+    })();
+    </script>
+  `;
+}
 
 // --------------------------------------------------------------------------
 // 1. SPECIFIER RESOURCES COMPONENT (FOR PRODUCT PAGES)
@@ -448,9 +501,14 @@ function renderProjectsHubContent() {
           <div data-pcat="${p.categories.join(' ')}" class="proj-card bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all flex flex-col justify-between group">
             <div>
               <div class="relative h-56 overflow-hidden bg-slate-900">
-                <img src="${p.imageUrl}" alt="${escapeHtml(p.title)} - ${escapeHtml(p.location)}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" width="400" height="224" loading="lazy" />
-                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
-                <div class="absolute bottom-3 left-4 right-4 flex items-center justify-between text-white text-xs">
+                ${renderStaticCardSlider(
+                  p.gallery && p.gallery.length ? p.gallery : [p.imageUrl],
+                  `${p.title} - ${p.location}`,
+                  '',
+                  'h-56'
+                )}
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none"></div>
+                <div class="absolute bottom-3 left-4 right-4 flex items-center justify-between text-white text-xs pointer-events-none z-10">
                   <span class="flex items-center gap-1 font-semibold">
                     <svg class="w-3.5 h-3.5 text-cyan-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
                     ${escapeHtml(p.location)}
@@ -509,6 +567,8 @@ function renderProjectsHubContent() {
         });
       })();
       </script>
+
+      ${getCardSliderInitScript()}
 
       <!-- Video Demonstrations Showcase -->
       <section class="bg-slate-900 text-white rounded-2xl p-6 sm:p-10 shadow-xl">
@@ -817,15 +877,18 @@ function renderProductsHubContent(products, Fh, getNormalizedCategory) {
           const s = Fh[p.id] || p.id;
           const normCat = getNormalizedCategory(p);
           const badgeLabel = normCat === 'fountain' ? 'Water Fountain' : normCat === 'nozzles' ? 'Nozzle & Jet' : normCat === 'lights' ? 'IP68 Lighting' : 'Hardware & Controls';
+          const media = PRODUCT_MEDIA_HUB[p.id] || [];
+          const imgs = [];
+          if (p.imageUrl) imgs.push(p.imageUrl);
+          for (const m of media) {
+            if ((!m.type || m.type === 'image') && m.src && !imgs.includes(m.src)) imgs.push(m.src);
+          }
+          const vidCount = media.filter(m => m.type === 'video').length;
+          const badgeHtml = `<span class="absolute top-3 left-3 bg-slate-900/85 backdrop-blur-md text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider border border-white/10 shadow-xs z-10 pointer-events-none">${badgeLabel}</span>`;
           return `
             <div data-prod-cat="${normCat}" class="prod-catalog-card bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
               <div>
-                <div class="relative h-48 overflow-hidden bg-slate-900">
-                  <img src="${p.imageUrl}" alt="${escapeHtml(p.title)}" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" width="400" height="192" loading="lazy" />
-                  <span class="absolute top-3 left-3 bg-slate-900/85 backdrop-blur-md text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider border border-white/10 shadow-xs">
-                    ${badgeLabel}
-                  </span>
-                </div>
+                ${renderStaticCardSlider(imgs, p.title, badgeHtml, 'h-48', vidCount)}
                 <div class="p-6">
                   <h3 class="text-lg font-bold text-slate-900 mb-2 leading-snug">
                     <a href="/water-fountain-products/${s}" class="hover:text-cyan-600 transition-colors">${escapeHtml(p.title)}</a>
@@ -833,15 +896,20 @@ function renderProductsHubContent(products, Fh, getNormalizedCategory) {
                   <p class="text-sm text-slate-600 line-clamp-2 mb-4 leading-relaxed">${escapeHtml(p.description)}</p>
                 </div>
               </div>
-              <div class="px-6 pb-6 pt-0">
-                <a href="/water-fountain-products/${s}" class="w-full bg-slate-50 hover:bg-cyan-600 hover:text-white text-slate-800 text-xs font-bold py-2.5 px-4 rounded-lg border border-slate-200 hover:border-cyan-600 transition-all flex items-center justify-center gap-1.5 shadow-2xs">
-                  <span>Explore Specifications &amp; Media</span> &rarr;
+              <div class="px-6 pb-6 pt-0 flex items-center gap-2">
+                <a href="/water-fountain-products/${s}" class="flex-1 bg-slate-50 hover:bg-cyan-600 hover:text-white text-slate-800 text-xs font-bold py-2.5 px-3 rounded-lg border border-slate-200 hover:border-cyan-600 transition-all flex items-center justify-center gap-1.5 shadow-2xs">
+                  <span>Explore Specs &amp; Media</span> &rarr;
+                </a>
+                <a href="https://wa.me/918530753091?text=Hi%20Fludio,%20please%20share%20pricing%20and%20technical%20BOQ%20for%20${encodeURIComponent(p.title)}" target="_blank" rel="noopener noreferrer" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold py-2.5 px-3 rounded-lg transition-all whitespace-nowrap shadow-2xs" title="Quick Quote on WhatsApp">
+                  WhatsApp Quote
                 </a>
               </div>
             </div>
           `;
         }).join('')}
       </div>
+
+      ${getCardSliderInitScript()}
 
       <script>
       (function() {

@@ -6,9 +6,14 @@ Allow: /
 Allow: /llms.txt
 Allow: /llms-full.txt
 Allow: /sitemap.xml
+Allow: /docs/
 Allow: /images/
 Allow: /videos/
 Allow: /media/
+Disallow: /Fountain%20photo%20and%20videos/
+Disallow: /*.cjs$
+Disallow: /1/
+Disallow: /2/
 
 # Primary Search Engine Crawlers
 User-agent: Googlebot

@@ -130,17 +130,43 @@ const Fh = {
 };
 
 const PRODUCT_PRICES = {
-  "underwater-light": { low: "3500", high: "18500" },
-  "ring-light": { low: "4800", high: "22000" },
-  "nozzles": { low: "1200", high: "45000" },
+  "underwater-light": { low: "2800", high: "18500" },
+  "ring-light": { low: "4200", high: "22000" },
+  "nozzles": { low: "950", high: "45000" },
   "aerators": { low: "45000", high: "280000" },
   "multi-nozzles": { low: "28000", high: "185000" },
-  "panels": { low: "85000", high: "550000" },
-  "sheetfall": { low: "8500", high: "75000" },
-  "laminar-jet": { low: "32000", high: "145000" },
+  "panels": { low: "65000", high: "550000" },
+  "sheetfall": { low: "6500", high: "75000" },
+  "laminar-jet": { low: "28000", high: "145000" },
   "dry-deck-jet": { low: "18000", high: "95000" },
-  "static-tiered": { low: "65000", high: "480000" },
-  "digital-water-curtain": { low: "350000", high: "1850000" }
+  "static-tiered": { low: "55000", high: "480000" },
+  "digital-water-curtain": { low: "280000", high: "1850000" },
+  "musical-dancing-fountain": { low: "450000", high: "4500000" },
+  "water-screen-projection": { low: "650000", high: "3800000" },
+  "solar-floating-lake-aerator": { low: "165000", high: "620000" },
+  "sequencing-wave-chaser-fountain": { low: "145000", high: "950000" },
+  "fiber-frp-decorative-fountain": { low: "18000", high: "185000" },
+  "frothy-foam-geyser-fountain": { low: "3200", high: "28000" },
+  "mushroom-bell-dome-fountain": { low: "2400", high: "16500" },
+  "high-pressure-mist-cooling-fountain": { low: "48000", high: "350000" },
+  "comet-single-jet-precision-nozzle": { low: "950", high: "8500" },
+  "cascade-frothy-column-nozzle": { low: "3200", high: "24000" },
+  "fan-jet-wide-angle-nozzle": { low: "1800", high: "12500" },
+  "butterfly-pattern-fountain-nozzle": { low: "2600", high: "14000" },
+  "flower-bloom-tiered-nozzle": { low: "2800", high: "18000" },
+  "center-shooter-high-thrust-jet": { low: "6500", high: "68000" },
+  "high-volume-aerator-nozzle": { low: "3500", high: "32000" },
+  "stainless-steel-ring-fountain-manifold": { low: "24000", high: "265000" },
+  "decorative-landscape-ambient-led-lighting": { low: "2200", high: "28000" },
+  "dmx512-musical-fountain-controller": { low: "45000", high: "380000" },
+  "stainless-steel-waterfall-weir-trough": { low: "6800", high: "65000" },
+  "ss-water-body-integrated-trough": { low: "32000", high: "240000" },
+  "solar-submersible-fountain-pump": { low: "42000", high: "320000" },
+  "floating-wetland-plant-islands": { low: "18000", high: "240000" },
+  "frp-architectural-fountain-sculptures": { low: "45000", high: "650000" },
+  "solid-water-column-fountains": { low: "65000", high: "420000" },
+  "diamond-cluster-fountain-nozzle": { low: "4500", high: "24000" },
+  "rotating-windmill-fountain-nozzle": { low: "3800", high: "18500" }
 };
 
 
@@ -215,7 +241,7 @@ const COMMON_HEAD_SCRIPTS = `
       gtag('js', new Date());
       gtag('config', 'G-9MLEYXELL7', { send_page_view: true });
     </script>
-    <script type="module" crossorigin src="/assets/index-D7xK9mP2.js?v=20261118-restored"></script>
+    <script type="module" crossorigin src="/assets/index-D7xK9mP2.js?v=20261128-seo"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-CCiPlLJO.css">
 `;
 
@@ -257,7 +283,7 @@ const SHARED_LOCAL_SCHEMA = {
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "5.0",
-    "reviewCount": "128",
+    "reviewCount": "24",
     "bestRating": "5",
     "worstRating": "1"
   },
@@ -382,12 +408,12 @@ function renderFooter() {
               Turnkey Services
             </h4>
             <ul class="flex flex-col gap-3">
-              <li><a href="/services" class="text-slate-300 hover:text-cyan-300 text-xs font-medium transition-all hover:translate-x-1 text-left inline-block">Turnkey Fountain Projects</a></li>
-              <li><a href="/services" class="text-slate-300 hover:text-cyan-300 text-xs font-medium transition-all hover:translate-x-1 text-left inline-block">Material Supply &amp; Installation</a></li>
-              <li><a href="/services" class="text-slate-300 hover:text-cyan-300 text-xs font-medium transition-all hover:translate-x-1 text-left inline-block">Government &amp; Municipal Consultancy</a></li>
-              <li><a href="/services" class="text-slate-300 hover:text-cyan-300 text-xs font-medium transition-all hover:translate-x-1 text-left inline-block">Dry Deck Fountain Engineering</a></li>
-              <li><a href="/services" class="text-slate-300 hover:text-cyan-300 text-xs font-medium transition-all hover:translate-x-1 text-left inline-block">DMX 512 Control Panel Setup</a></li>
-              <li><a href="/services" class="text-slate-300 hover:text-cyan-300 text-xs font-medium transition-all hover:translate-x-1 text-left inline-block">Lake Aeration &amp; Ecological Care</a></li>
+              <li><a href="/fountain-design-installation-services" class="text-slate-300 hover:text-cyan-300 text-xs font-medium transition-all hover:translate-x-1 text-left inline-block">Turnkey Fountain Projects</a></li>
+              <li><a href="/fountain-design-installation-services" class="text-slate-300 hover:text-cyan-300 text-xs font-medium transition-all hover:translate-x-1 text-left inline-block">Material Supply &amp; Installation</a></li>
+              <li><a href="/fountain-design-installation-services" class="text-slate-300 hover:text-cyan-300 text-xs font-medium transition-all hover:translate-x-1 text-left inline-block">Government &amp; Municipal Consultancy</a></li>
+              <li><a href="/fountain-design-installation-services" class="text-slate-300 hover:text-cyan-300 text-xs font-medium transition-all hover:translate-x-1 text-left inline-block">Dry Deck Fountain Engineering</a></li>
+              <li><a href="/fountain-design-installation-services" class="text-slate-300 hover:text-cyan-300 text-xs font-medium transition-all hover:translate-x-1 text-left inline-block">DMX 512 Control Panel Setup</a></li>
+              <li><a href="/fountain-design-installation-services" class="text-slate-300 hover:text-cyan-300 text-xs font-medium transition-all hover:translate-x-1 text-left inline-block">Lake Aeration &amp; Ecological Care</a></li>
             </ul>
             <div class="mt-6 pt-4 border-t border-white/10">
               <span class="text-[11px] text-cyan-300 font-bold block uppercase tracking-wider mb-1">Technical Compliance</span>
@@ -401,12 +427,12 @@ function renderFooter() {
               Company &amp; Insights
             </h4>
             <ul class="flex flex-col gap-3">
-              <li><a href="/about" class="text-slate-300 hover:text-cyan-300 text-xs font-medium transition-all hover:translate-x-1 text-left inline-block">About Fludio</a></li>
-              <li><a href="/projects" class="text-slate-300 hover:text-cyan-300 text-xs font-medium transition-all hover:translate-x-1 text-left inline-block">PAN India Portfolio</a></li>
-              <li><a href="/blog" class="text-slate-300 hover:text-cyan-300 text-xs font-medium transition-all hover:translate-x-1 text-left inline-block">Blog &amp; Engineering Articles</a></li>
-              <li><a href="/testimonials" class="text-slate-300 hover:text-cyan-300 text-xs font-medium transition-all hover:translate-x-1 text-left inline-block">Client Testimonials &amp; Reviews</a></li>
-              <li><a href="/faq" class="text-slate-300 hover:text-cyan-300 text-xs font-medium transition-all hover:translate-x-1 text-left inline-block">Technical FAQs (24)</a></li>
-              <li><a href="/contact" class="text-slate-300 hover:text-cyan-300 text-xs font-medium transition-all hover:translate-x-1 text-left inline-block">Contact Engineering Team</a></li>
+              <li><a href="/about-water-fountain-engineers" class="text-slate-300 hover:text-cyan-300 text-xs font-medium transition-all hover:translate-x-1 text-left inline-block">About Fludio</a></li>
+              <li><a href="/water-fountain-projects-portfolio" class="text-slate-300 hover:text-cyan-300 text-xs font-medium transition-all hover:translate-x-1 text-left inline-block">PAN India Portfolio</a></li>
+              <li><a href="/fountain-engineering-blog" class="text-slate-300 hover:text-cyan-300 text-xs font-medium transition-all hover:translate-x-1 text-left inline-block">Blog &amp; Engineering Articles</a></li>
+              <li><a href="/client-reviews-testimonials" class="text-slate-300 hover:text-cyan-300 text-xs font-medium transition-all hover:translate-x-1 text-left inline-block">Client Testimonials &amp; Reviews</a></li>
+              <li><a href="/water-fountain-faqs" class="text-slate-300 hover:text-cyan-300 text-xs font-medium transition-all hover:translate-x-1 text-left inline-block">Technical FAQs (24)</a></li>
+              <li><a href="/contact-water-fountain-experts" class="text-slate-300 hover:text-cyan-300 text-xs font-medium transition-all hover:translate-x-1 text-left inline-block">Contact Engineering Team</a></li>
             </ul>
           </div>
 
@@ -423,12 +449,15 @@ function renderFooter() {
             <div>
               <h4 class="font-headline text-xs font-bold uppercase tracking-widest text-cyan-400 mb-2 flex items-center gap-2">
                 <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>
-                Key Project Territories
+                Regional Engineering Hubs
               </h4>
-              <p class="font-body text-xs text-slate-300 leading-relaxed">
-                <strong class="text-white">Pune:</strong> PCMC, Hinjawadi, Baner, Kothrud<br />
-                <strong class="text-white">Mumbai:</strong> BKC, South Mumbai, Navi Mumbai, Thane<br />
-                <strong class="text-white">India:</strong> Delhi NCR, Bengaluru, Hyderabad, Jaipur, Kolkata
+              <p class="font-body text-xs text-slate-300 leading-relaxed flex flex-wrap gap-x-2.5 gap-y-1">
+                <a href="/fountain-manufacturer-pune" class="text-cyan-300 hover:underline font-semibold">Pune &amp; PCMC</a> &bull;
+                <a href="/fountain-manufacturer-mumbai" class="text-cyan-300 hover:underline font-semibold">Mumbai &amp; BKC</a> &bull;
+                <a href="/fountain-manufacturer-bengaluru" class="text-cyan-300 hover:underline font-semibold">Bengaluru</a> &bull;
+                <a href="/fountain-manufacturer-delhi-ncr" class="text-cyan-300 hover:underline font-semibold">Delhi NCR</a> &bull;
+                <a href="/fountain-manufacturer-hyderabad" class="text-cyan-300 hover:underline font-semibold">Hyderabad</a> &bull;
+                <a href="/fountain-manufacturer-resorts-hotels" class="text-cyan-300 hover:underline font-semibold">Goa &amp; Resorts</a>
               </p>
             </div>
             <div class="space-y-2.5">
@@ -749,14 +778,33 @@ function renderProductMediaGallery(p) {
 
 // 1. GENERATE PRODUCT PAGES WITH COMPETITOR COMPARISON
 // --------------------------------------------------------------------------
-products.forEach(p => {
-  const slug = Fh[p.id] || p.id;
-  const targetDir = path.join(__dirname, 'water-fountain-products', slug);
+const LEGACY_PRODUCT_ALIASES = {
+  'precision-comet-fountain-nozzles': 'comet-single-jet-precision-nozzle',
+  'frothy-foam-geyser-fountain-jets': 'frothy-foam-geyser-fountain',
+  'stainless-steel-ring-fountain-manifolds': 'stainless-steel-ring-fountain-manifold',
+  'mushroom-bell-dome-water-fountain': 'mushroom-bell-dome-fountain',
+  'center-shooter-high-thrust-fountain-jet': 'center-shooter-high-thrust-jet',
+  'fan-jet-wide-angle-fountain-nozzle': 'fan-jet-wide-angle-nozzle',
+  'cascade-frothy-column-fountain-nozzle': 'cascade-frothy-column-nozzle',
+  'butterfly-pattern-architectural-nozzle': 'butterfly-pattern-fountain-nozzle',
+  'flower-blossom-multi-tier-fountain-nozzle': 'flower-bloom-tiered-nozzle',
+  'high-pressure-cooling-mist-fog-fountain': 'high-pressure-mist-cooling-fountain',
+  'high-pressure-arc-water-screen-system': 'water-screen-projection',
+  'water-screen-multimedia-video-projection': 'water-screen-projection',
+  'solar-powered-floating-lake-aerator': 'solar-floating-lake-aerator',
+  'fiber-frp-decorative-tiered-fountain': 'fiber-frp-decorative-fountain',
+  'decorative-landscape-ambient-lighting': 'decorative-landscape-ambient-led-lighting',
+  'sequencing-wave-chaser-fountain-system': 'sequencing-wave-chaser-fountain'
+};
+
+function writeProductPageHtml(p, outputSlug, canonicalSlug) {
+  const slug = canonicalSlug;
+  const targetDir = path.join(__dirname, 'water-fountain-products', outputSlug);
   ensureDirSync(targetDir);
 
   const canonicalUrl = `https://www.fludio.in/water-fountain-products/${slug}`;
-  const pageTitle = `${p.title} | Fludio Fountain Solutions India`;
-  const metaDesc = `${p.title} manufactured by Fludio Water Solutions India in 304L stainless steel. Certified IP68 submersible, DMX 512 compatible, turnkey supply and installation across India.`;
+  const pageTitle = p.metaTitle || `${p.title} | Fludio India`;
+  const metaDesc = p.metaDescription || `${p.title} in SS304L by Fludio Pune. IP68 certified, DMX 512 compatible, turnkey supply & PAN-India installation.`;
 
   const breadcrumbsSchema = {
     "@context": "https://schema.org",
@@ -769,17 +817,26 @@ products.forEach(p => {
   };
 
   const prices = PRODUCT_PRICES[p.id] || { low: "5000", high: "100000" };
+  const priceRangeDisplay = `\u20B9${Number(prices.low).toLocaleString('en-IN')} \u2013 \u20B9${Number(prices.high).toLocaleString('en-IN')}`;
+  const productMedia = PRODUCT_MEDIA[p.id] || [];
+  const productVideos = productMedia.filter(m => m.type === 'video' && m.src);
+  const productThumbImg = `https://www.fludio.in${p.imageUrl}`;
+
   const productSchema = {
     "@context": "https://schema.org",
     "@type": "Product",
     "@id": `${canonicalUrl}#product`,
     "name": p.title,
-    "image": `https://www.fludio.in${p.imageUrl}`,
+    "image": productThumbImg,
     "description": p.description,
+    "sku": `FLU-${p.id.toUpperCase()}`,
+    "mpn": `FLUDIO-${p.id.toUpperCase()}-2026`,
+    "material": "SS304L / 316L Stainless Steel",
     "brand": { "@type": "Brand", "name": "Fludio" },
     "manufacturer": { "@id": "https://www.fludio.in/#organization" },
     "offers": {
       "@type": "AggregateOffer",
+      "url": canonicalUrl,
       "priceCurrency": "INR",
       "lowPrice": prices.low,
       "highPrice": prices.high,
@@ -790,11 +847,24 @@ products.forEach(p => {
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "5.0",
-      "reviewCount": "34",
+      "reviewCount": "24",
       "bestRating": "5",
       "worstRating": "1"
     }
   };
+
+  const videoSchemas = productVideos.slice(0, 3).map((vid, vIdx) => ({
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "@id": `${canonicalUrl}#video-${vIdx + 1}`,
+    "name": vid.title || `${p.title} Live Site & Factory Demo`,
+    "description": `${p.title} demonstration by Fludio Water Solutions: ${(p.description || '').slice(0, 160)}`,
+    "thumbnailUrl": [productThumbImg],
+    "uploadDate": "2026-11-11T09:00:00+05:30",
+    "contentUrl": `https://www.fludio.in${vid.src}`,
+    "embedUrl": canonicalUrl,
+    "publisher": { "@id": "https://www.fludio.in/#organization" }
+  }));
 
   const faqSchema = p.faqs && p.faqs.length > 0 ? {
     "@context": "https://schema.org",
@@ -809,8 +879,35 @@ products.forEach(p => {
     }))
   } : null;
 
-  const schemas = [SHARED_ORG_SCHEMA, SHARED_LOCAL_SCHEMA, breadcrumbsSchema, productSchema];
+  const schemas = [SHARED_ORG_SCHEMA, SHARED_LOCAL_SCHEMA, breadcrumbsSchema, productSchema, ...videoSchemas];
   if (faqSchema) schemas.push(faqSchema);
+
+  const matchingBlogs = blogs.filter(b => {
+    const tUrl = (b.targetCommercialUrl || '').toLowerCase();
+    return tUrl.includes(`/${slug.toLowerCase()}`) || tUrl.includes(`/${p.id.toLowerCase()}`) ||
+      (b.targetCommercialAnchor || '').toLowerCase().includes(p.title.toLowerCase().slice(0, 14));
+  }).slice(0, 3);
+  const relatedBlogsHtml = matchingBlogs.length > 0 ? `
+    <section class="mt-14 bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+        <div>
+          <span class="text-cyan-700 text-xs font-bold uppercase tracking-wider block mb-1">Technical Knowledge &amp; Sizing Guides</span>
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Engineering Guides for ${escapeHtml(p.title)}</h2>
+        </div>
+        <a href="/fountain-engineering-blog" class="text-xs font-bold text-cyan-700 hover:underline whitespace-nowrap">Browse All ${blogs.length} Articles &rarr;</a>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        ${matchingBlogs.map(rb => `
+          <a href="/fountain-engineering-blog/${rb.id}" class="group block bg-slate-50 hover:bg-cyan-50/60 border border-slate-200 hover:border-cyan-400 rounded-xl p-5 transition-all">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-cyan-700 block mb-2">${escapeHtml(rb.category)} &bull; ${escapeHtml(rb.readTime || '8 min read')}</span>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-cyan-800 leading-snug mb-2">${escapeHtml(rb.title)}</h3>
+            <p class="text-xs text-slate-600 line-clamp-2 mb-3">${escapeHtml(rb.description)}</p>
+            <span class="text-xs font-bold text-cyan-700">Read Engineering Guide &rarr;</span>
+          </a>
+        `).join('')}
+      </div>
+    </section>
+  ` : '';
 
   let subproductsHtml = '';
   if (p.subproducts && p.subproducts.length > 0) {
@@ -953,11 +1050,16 @@ ${JSON.stringify(schemas, null, 2)}
             <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight">
               ${escapeHtml(p.title)}
             </h1>
-            <div class="flex items-center gap-3 text-sm text-slate-600">
+            <div class="flex flex-wrap items-center gap-3 text-sm text-slate-600">
               <span class="text-amber-500 font-bold">★★★★★</span>
-              <span class="font-semibold text-slate-800">5.0 / 5.0 Rating</span>
+              <span class="font-semibold text-slate-800">5.0 / 5.0 (24 Verified Reviews)</span>
               <span class="text-slate-400">&bull;</span>
-              <span>128 Verified Commercial Projects PAN India</span>
+              <span>300+ Commercial Projects PAN India</span>
+            </div>
+            <div class="inline-flex flex-wrap items-center gap-2 bg-white border border-cyan-200 rounded-xl px-4 py-2.5 shadow-2xs">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-cyan-800">Indicative Ex-Works Range:</span>
+              <span class="text-sm font-mono font-extrabold text-slate-900">${priceRangeDisplay}</span>
+              <span class="text-[11px] text-slate-500">(GST Extra &bull; Custom BOQ in 24 hrs)</span>
             </div>
             <p class="text-base text-slate-700 leading-relaxed">
               ${escapeHtml(p.description)}
@@ -975,6 +1077,7 @@ ${JSON.stringify(schemas, null, 2)}
               <a href="tel:+918530753091" class="border border-slate-300 hover:border-cyan-600 hover:text-cyan-600 text-slate-700 font-semibold px-6 py-3 rounded-lg transition-all flex items-center gap-2">
                 <span>📞</span> +91 85307 53091
               </a>
+              ${p.datasheetUrl ? `<a href="${p.datasheetUrl}" target="_blank" rel="noopener noreferrer" class="border border-cyan-600 text-cyan-800 hover:bg-cyan-50 font-semibold px-6 py-3 rounded-lg transition-all flex items-center gap-2"><span>📄</span> Technical Datasheet (PDF)</a>` : ''}
             </div>
           </div>
 
@@ -991,6 +1094,7 @@ ${JSON.stringify(schemas, null, 2)}
         ${renderSpecifierResources(p)}
         ${renderEngineeringCertifications()}
         ${faqsHtml}
+        ${relatedBlogsHtml}
 
         <!-- RFQ CTA Banner -->
         <section class="mt-16 bg-gradient-to-r from-cyan-900 to-slate-900 rounded-2xl p-8 sm:p-12 text-white shadow-xl">
@@ -1017,6 +1121,19 @@ ${JSON.stringify(schemas, null, 2)}
 </html>`;
 
   fs.writeFileSync(path.join(targetDir, 'index.html'), fullHtml, 'utf8');
+}
+
+products.forEach(p => {
+  const slug = Fh[p.id] || p.id;
+  writeProductPageHtml(p, slug, slug);
+});
+
+Object.entries(LEGACY_PRODUCT_ALIASES).forEach(([legacySlug, targetId]) => {
+  const p = products.find(item => item.id === targetId || (Fh[item.id] || item.id) === targetId);
+  if (p) {
+    const canonicalSlug = Fh[p.id] || p.id;
+    writeProductPageHtml(p, legacySlug, canonicalSlug);
+  }
 });
 
 // --------------------------------------------------------------------------
@@ -1027,8 +1144,18 @@ blogs.forEach(b => {
   ensureDirSync(targetDir);
 
   const canonicalUrl = `https://www.fludio.in/fountain-engineering-blog/${b.id}`;
-  const pageTitle = `${b.title} | Fludio Engineering Technical Blog`;
-  const metaDesc = `${b.description.slice(0, 150)} Read the comprehensive technical engineering guide by Fludio Water Solutions India.`;
+  const pageTitle = b.seoTitle || `${b.title} | Fludio Blog`;
+  const rawDesc = b.metaDescription || `${b.description.slice(0, 152)}`;
+  const metaDesc = rawDesc.length > 160 ? rawDesc.slice(0, 157).trimEnd() + '...' : rawDesc;
+
+  const rawComm = b.targetCommercialUrl || '';
+  const commTail = rawComm.split('/').filter(Boolean).pop() || '';
+  const resolvedCommSlug = Fh[commTail] || commTail;
+  const normalizedCommUrl = rawComm
+    ? (rawComm.includes('/water-fountain-products/') || rawComm.includes('/products/')
+      ? `/water-fountain-products/${resolvedCommSlug}`
+      : rawComm)
+    : '';
 
   const breadcrumbsSchema = {
     "@context": "https://schema.org",
@@ -1054,17 +1181,17 @@ blogs.forEach(b => {
     "mainEntityOfPage": canonicalUrl
   };
 
-  if (b.targetCommercialUrl) {
+  if (normalizedCommUrl) {
     articleSchema.about = {
       "@type": "Product",
       "name": b.targetCommercialAnchor || b.title,
-      "url": `https://www.fludio.in${b.targetCommercialUrl}`
+      "url": `https://www.fludio.in${normalizedCommUrl}`
     };
     articleSchema.mentions = [
       {
         "@type": "Thing",
         "name": b.targetCommercialAnchor || b.title,
-        "url": `https://www.fludio.in${b.targetCommercialUrl}`
+        "url": `https://www.fludio.in${normalizedCommUrl}`
       }
     ];
   }
@@ -1136,17 +1263,22 @@ blogs.forEach(b => {
     </section>
   ` : '';
 
-  const commercialHtml = b.targetCommercialUrl ? `
+  const commercialHtml = normalizedCommUrl ? `
     <div class="mt-8 p-5 bg-cyan-50 border border-cyan-200 rounded-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
       <div>
         <span class="text-xs font-bold text-cyan-800 uppercase tracking-wider block">Commercial Engineering Reference</span>
-        <a href="${b.targetCommercialUrl}" class="text-base font-bold text-cyan-950 hover:underline">
+        <a href="${normalizedCommUrl}" class="text-base font-bold text-cyan-950 hover:underline">
           ${escapeHtml(b.targetCommercialAnchor || b.title)} &rarr;
         </a>
       </div>
-      <a href="${b.targetCommercialUrl}" class="bg-cyan-600 hover:bg-cyan-700 text-white text-xs font-bold px-4 py-2 rounded-lg transition-all whitespace-nowrap">
-        Explore Hardware
-      </a>
+      <div class="flex flex-wrap items-center gap-2 shrink-0">
+        <a href="${normalizedCommUrl}" class="bg-cyan-600 hover:bg-cyan-700 text-white text-xs font-bold px-4 py-2 rounded-lg transition-all whitespace-nowrap">
+          Explore Hardware
+        </a>
+        <a href="https://wa.me/918530753091?text=Hi%20Fludio,%20I%20need%20pricing%20%26%20CAD%20for%20${encodeURIComponent(b.targetCommercialAnchor || b.title)}" target="_blank" rel="noopener noreferrer" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-4 py-2 rounded-lg transition-all whitespace-nowrap">
+          WhatsApp BOQ
+        </a>
+      </div>
     </div>
   ` : '';
 
@@ -1259,8 +1391,8 @@ const regionalHubs = [
   {
     path: 'fountain-manufacturer-pune',
     city: 'Pune & PCMC',
-    title: 'Musical Fountain Manufacturer in Pune | Turnkey Fountain Solutions | Fludio',
-    desc: 'Fludio Water Solutions is Pune premier musical fountain manufacturer based at Narhe Dhayari Industrial Estate. Turnkey DMX 512 fountains, IP68 lights & nozzles across Pune & PCMC.',
+    title: 'Musical Fountain Manufacturer in Pune | Fludio Works',
+    desc: 'Pune musical fountain manufacturer at Narhe Dhayari. Turnkey DMX 512 dancing fountains, IP68 lights, dry decks & nozzles with 24-hour site support.',
     h1: 'Premier Musical Fountain Manufacturer & Contractor in Pune',
     sub: 'Direct engineering works at Khedekar Industrial Estate, Narhe Dhayari Road, Pune. Factory visits, live hydraulic testing, and 24-hour on-site engineer dispatch across Pune, PCMC, Baner, Hinjawadi, and Kothrud.',
     highlights: [
@@ -1277,8 +1409,8 @@ const regionalHubs = [
   {
     path: 'fountain-manufacturer-mumbai',
     city: 'Mumbai, Thane & Navi Mumbai',
-    title: 'Musical Fountain Manufacturer in Mumbai & Thane | Commercial Solutions | Fludio',
-    desc: 'Leading musical fountain manufacturer and contractor in Mumbai, BKC, Thane & Navi Mumbai. Marine-grade 316L underwater lights, dancing fountains, and digital water curtains.',
+    title: 'Musical Fountain Manufacturer in Mumbai & Thane | Fludio',
+    desc: 'Commercial musical fountain contractor in Mumbai, BKC, Thane & Navi Mumbai. Marine 316L IP68 underwater lights, sheetfalls & digital water curtains.',
     h1: 'Turnkey Musical Fountain Engineering in Mumbai, BKC & Thane',
     sub: 'Delivering coastal-resilient architectural water features for BKC corporate headquarters, luxury residential high-rises in South Mumbai, and municipal lake revitalizations in Thane and Navi Mumbai.',
     highlights: [
@@ -1295,8 +1427,8 @@ const regionalHubs = [
   {
     path: 'fountain-manufacturer-bengaluru',
     city: 'Bengaluru',
-    title: 'Water Fountain Manufacturer & Contractor in Bengaluru | Fludio India',
-    desc: 'Turnkey commercial fountain engineering in Bengaluru. Interactive dry deck fountains, corporate reflection pools, and DMX musical water shows across Electronic City and Whitefield.',
+    title: 'Water Fountain Manufacturer in Bengaluru | Fludio India',
+    desc: 'Turnkey commercial fountain engineering in Bengaluru. Interactive dry deck plazas, IT park reflection pools & DMX musical water shows across Whitefield.',
     h1: 'Commercial Water Fountain Engineering in Bengaluru',
     sub: 'Partnering with leading tech parks, corporate campuses, and luxury developers across Electronic City, Whitefield, Outer Ring Road, and North Bengaluru.',
     highlights: [
@@ -1313,8 +1445,8 @@ const regionalHubs = [
   {
     path: 'fountain-manufacturer-delhi-ncr',
     city: 'Delhi NCR, Gurgaon & Noida',
-    title: 'Fountain Manufacturer & Contractor in Delhi NCR, Gurgaon & Noida | Fludio',
-    desc: 'Turnkey musical fountain manufacturer serving Delhi NCR, Gurugram, Noida, and Faridabad. Municipal landmark fountains, smart city plazas, and lake aeration systems.',
+    title: 'Fountain Manufacturer in Delhi NCR & Noida | Fludio',
+    desc: 'Turnkey musical fountain manufacturer serving Delhi NCR, Gurugram & Noida. CPWD-compliant municipal fountains, dry decks & floating lake aerators.',
     h1: 'Turnkey Musical Fountain Engineering in Delhi NCR',
     sub: 'Executing monumental municipal fountains, public square dry decks, and luxury farmhouse water features across New Delhi, Gurugram, Noida, and Greater Noida.',
     highlights: [
@@ -1331,8 +1463,8 @@ const regionalHubs = [
   {
     path: 'fountain-manufacturer-hyderabad',
     city: 'Hyderabad & Telangana',
-    title: 'Musical Fountain Manufacturer in Hyderabad | Commercial Water Features | Fludio',
-    desc: 'Leading musical fountain manufacturer and contractor in Hyderabad. Gated community water features, HITEC City plaza fountains, and large lake aerators.',
+    title: 'Musical Fountain Manufacturer in Hyderabad | Fludio',
+    desc: 'Leading musical fountain contractor in Hyderabad. Gated community cascades, HITEC City dry deck plazas & high-SOTR floating lake aerators.',
     h1: 'Turnkey Architectural Fountain Solutions in Hyderabad',
     sub: 'Designing iconic water features for premium gated villa communities, HITEC City commercial towers, Financial District plazas, and public lake aerations in Hyderabad.',
     highlights: [
@@ -1349,8 +1481,8 @@ const regionalHubs = [
   {
     path: 'fountain-manufacturer-resorts-hotels',
     city: 'Goa & Luxury Resorts',
-    title: 'Luxury Hotel & Resort Fountain Solutions India | Goa, Jaipur, Udaipur | Fludio',
-    desc: 'Turnkey luxury fountain design and engineering for destination hotels and resorts in Goa, Udaipur, Jaipur, and Kerala. Acoustic water walls, arrival lagoons & reflection pools.',
+    title: 'Luxury Hotel & Resort Fountain Design India | Fludio',
+    desc: 'Turnkey resort & hospitality fountain engineering for Goa, Udaipur, Jaipur & Kerala. Acoustic sheetfalls, infinity lagoons & nocturnal LED features.',
     h1: 'Turnkey Water Feature Engineering for Luxury Hotels & Resorts',
     sub: 'Crafting unforgettable guest arrival experiences, acoustic waterfall walls, and nocturnal illuminated water features for 5-star hotels and heritage palaces across Goa, Rajasthan, and Kerala.',
     highlights: [
@@ -1561,56 +1693,56 @@ const coreHubs = [
   {
     path: 'water-fountain-products',
     title: 'Water Fountain Products & Equipment Catalog | Fludio India',
-    desc: 'Browse Fludio Water Solutions commercial fountain products: IP68 304L underwater lights, fountain nozzles, DMX 512 control panels, digital water curtains, and floating lake aerators.',
+    desc: '37 commercial fountain systems & parts in SS304L: IP68 lights, dancing nozzles, DMX512 panels, dry deck jets & lake aerators. Factory pricing & BOQ.',
     h1: 'Commercial Water Fountain Equipment & Hydraulic Hardware',
     sub: 'Certified IP68 submersible lighting, CNC machined 304L stainless steel nozzles, and millisecond DMX 512 PLC automation manufactured in Pune for PAN-India deployment.'
   },
   {
     path: 'fountain-design-installation-services',
-    title: 'Fountain Design, Engineering & Turnkey Installation Services | Fludio',
-    desc: 'Turnkey musical fountain design, civil-hydraulic engineering, 3D fluid simulation, PLC automation, and nationwide installation services by Fludio Water Solutions.',
+    title: 'Turnkey Fountain Design & Installation India | Fludio',
+    desc: 'Turnkey musical fountain design, CAD/BIM engineering, 3D fluid simulation, PLC automation & nationwide commissioning across India.',
     h1: 'Turnkey Fountain Engineering & Installation Services',
     sub: 'From preliminary architectural concept and hydraulic schematics to on-site commissioning and lifetime AMC maintenance across India.'
   },
   {
     path: 'about-water-fountain-engineers',
-    title: 'About Fludio Water Solutions | Leading Fountain Engineers in India',
-    desc: 'Learn about Fludio Water Solutions, India premier fountain manufacturer and hydraulic engineering company based in Pune, Maharashtra.',
+    title: 'About Fludio Water Solutions | Fountain Engineers India',
+    desc: 'Meet Fludio Water Solutions in Pune — ISO-aligned musical fountain manufacturer & hydraulic engineering team with 300+ installations PAN India.',
     h1: 'Engineering Water into Synchronized Living Art',
     sub: 'Headquartered at Narhe Dhayari Industrial Estate, Pune, Fludio combines precision 304L metallurgy, industrial automation, and acoustic choreography.'
   },
   {
     path: 'water-fountain-projects-portfolio',
-    title: 'Water Fountain Projects & Installations Portfolio | Fludio India',
-    desc: 'Explore completed musical dancing fountains, dry deck plazas, digital water curtains, and resort water features executed by Fludio across India.',
+    title: 'Fountain Projects & Installations Portfolio | Fludio',
+    desc: 'See completed musical dancing fountains, dry deck plazas, digital water curtains & hotel water features delivered by Fludio across India.',
     h1: 'Featured Commercial & Municipal Installations',
     sub: 'Delivering turnkey architectural and musical fountain landmarks for smart cities, commercial tech parks, luxury resorts, and civic plazas.'
   },
   {
     path: 'fountain-engineering-blog',
-    title: 'Fountain Engineering Technical Blog & Knowledge Base | Fludio',
-    desc: 'Technical publications on DMX 512 musical fountain choreography, dry deck civil hydraulics, IP68 standards, and lake ecological aeration.',
+    title: 'Fountain Engineering Blog & Design Guides | Fludio India',
+    desc: '82 technical guides on musical fountain cost, DMX512 choreography, dry deck hydraulics, IP68 LED lighting, nozzle sizing & lake aeration.',
     h1: 'Fountain Engineering Technical Publications',
     sub: 'In-depth engineering whitepapers, hydraulic design guides, and automation standards authored by Fludio engineering specialists.'
   },
   {
     path: 'water-fountain-faqs',
-    title: 'Water Fountain FAQs & Technical Knowledge Base | Fludio',
-    desc: 'Frequently asked questions regarding commercial musical fountain costs, maintenance, DMX 512 protocol, water treatment, and turnkey contracts in India.',
+    title: 'Water Fountain FAQs, Pricing & Tech Specs | Fludio',
+    desc: 'Answers on commercial musical fountain cost in India, maintenance, DMX512 control, filtration, AMC & civil basin requirements.',
     h1: 'Frequently Asked Questions & Technical Advisory',
     sub: 'Clear, transparent answers to design, cost, power, and maintenance questions for architects, municipal bodies, and developers.'
   },
   {
     path: 'client-reviews-testimonials',
-    title: 'Client Reviews, Testimonials & Project Endorsements | Fludio',
-    desc: 'Read verified client testimonials and project endorsements from commercial developers, architects, and municipal corporations partnering with Fludio.',
+    title: 'Verified Client Reviews & Testimonials | Fludio India',
+    desc: 'Rated 5.0/5 across 24 verified Google reviews and 300+ fountain installations from commercial developers, architects & municipal bodies across India.',
     h1: 'Client Endorsements & Proven Track Record',
-    sub: 'Rated 5.0 out of 5 across 128 commercial and public fountain installations nationwide.'
+    sub: 'Rated 5.0 out of 5 across 24 verified Google reviews and 300+ commercial and public fountain installations nationwide.'
   },
   {
     path: 'contact-water-fountain-experts',
-    title: 'Contact Fountain Engineers & RFP Submissions | Fludio Pune',
-    desc: 'Get in touch with Fludio Water Solutions. Phone: +91 85307 53091 | Email: info@fludio.in | Works: Narhe Dhayari Industrial Estate, Pune, Maharashtra.',
+    title: 'Contact Fludio Fountain Engineers & Get Quote | Pune',
+    desc: 'Call +91 85307 53091 or email info@fludio.in for custom fountain BOQ, AutoCAD schematics & PAN-India site visits from Fludio Pune.',
     h1: 'Connect with Our Fountain Engineering Team',
     sub: 'Submit architectural drawings, request turnkey tenders, or schedule an on-site consultation anywhere in India.'
   }
@@ -2014,10 +2146,20 @@ ${JSON.stringify(schemas, null, 2)}
 // --------------------------------------------------------------------------
 // 5. OVERHAUL XML SITEMAP INCLUDING REGIONAL HUBS & IMAGES
 // --------------------------------------------------------------------------
-const today = '2026-11-11';
+const today = '2026-11-28';
+const HERO_DEMO_VIDEOS = [
+  { thumb: '/images/musical_fountain_hero.jpg', content: '/videos/fludio-musical-dancing-fountain-choreography-show-01.mp4', title: 'Amenora Grand Musical Dancing Fountain Show', desc: 'Variable frequency pumps synchronized with DMX 512 RGBW lighting in Pune.' },
+  { thumb: '/images/realtime-projects/fludio-architectural-sheetfall-waterfall-wall-cascade-01.jpeg', content: '/videos/fludio-architectural-sheetfall-waterfall-cascade-video-01.mp4', title: 'SS304L Architectural Sheetfall Waterfall Weir', desc: 'Glass-like laminar cascade blade engineered for luxury hotel atriums and resorts.' },
+  { thumb: '/images/realtime-projects/fludio-completed-commercial-residential-fountain-installation-01.jpeg', content: '/videos/fludio-interactive-dry-deck-plaza-fountain-video-01.mp4', title: 'Interactive Dry Deck Plaza Fountain', desc: 'Sub-millisecond 24V submersible solenoid valves with pedestrian grates.' },
+  { thumb: '/images/realtime-projects/fludio-digital-water-curtain-programmable-display-01.jpeg', content: '/videos/fludio-digital-water-curtain-interactive-rainfall-video-01.mp4', title: 'Interactive Digital Water Curtain Display', desc: 'High-density graphical falling water printer displaying logos and patterns.' },
+  { thumb: '/images/realtime-projects/fludio-solar-floating-lake-aerator-system-01.jpeg', content: '/videos/fludio-solar-floating-lake-aerator-water-quality-video-01.mp4', title: 'Solar Floating Lake Aerator System', desc: 'Zero-grid high-SOTR floating aerator restoring dissolved oxygen in township lakes.' },
+  { thumb: '/images/realtime-projects/fludio-architectural-static-pool-fountain-installation-01.jpeg', content: '/videos/fludio-water-screen-multimedia-video-projection-show-01.mp4', title: '3D Water Screen Laser & Video Projection', desc: 'Wide semi-circular hydro-shield fan screen for evening civic multimedia shows.' }
+];
+
 let sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   
   <!-- Primary Landing Page -->
   <url>
@@ -2034,7 +2176,14 @@ let sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
       <image:loc>https://www.fludio.in/images/musical_fountain_hero.jpg</image:loc>
       <image:title>Turnkey Musical Fountain Engineering</image:title>
       <image:caption>Automated Musical Fountain Show with DMX 512 Lighting and Audio Sync</image:caption>
-    </image:image>
+    </image:image>${HERO_DEMO_VIDEOS.map(v => `
+    <video:video>
+      <video:thumbnail_loc>https://www.fludio.in${v.thumb}</video:thumbnail_loc>
+      <video:title>${escapeHtml(v.title)}</video:title>
+      <video:description>${escapeHtml(v.desc)}</video:description>
+      <video:content_loc>https://www.fludio.in${v.content}</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>`).join('')}
   </url>
 
   <!-- Core Hub Pages -->
@@ -2043,30 +2192,55 @@ let sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
     <lastmod>${today}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://www.fludio.in/images/fountain_nozzle.jpg</image:loc>
+      <image:title>Fludio 37 Fountain Hardware Systems Catalog</image:title>
+      <image:caption>SS304L fountain nozzles, IP68 LED underwater spotlights, and DMX512 control panels</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.fludio.in/fountain-design-installation-services</loc>
     <lastmod>${today}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://www.fludio.in/images/musical_fountain_hero.jpg</image:loc>
+      <image:title>Turnkey Musical Fountain Design &amp; Installation India</image:title>
+      <image:caption>CAD schematics, hydraulic sizing, Pune factory fabrication, and PAN-India commissioning</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.fludio.in/about-water-fountain-engineers</loc>
     <lastmod>${today}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://www.fludio.in/images/business_deal_handshake.jpg</image:loc>
+      <image:title>Fludio Water Solutions Engineering Works Pune</image:title>
+      <image:caption>Precision 304L stainless steel fountain engineering works in Narhe Dhayari, Pune</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.fludio.in/water-fountain-projects-portfolio</loc>
     <lastmod>${today}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://www.fludio.in/images/realtime-projects/fludio-musical-dancing-fountain-installation-pune-01.jpeg</image:loc>
+      <image:title>Fludio Real-Time Commercial Fountain Portfolio</image:title>
+      <image:caption>Completed musical fountains, sheetfalls, and dry deck plazas across India</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.fludio.in/fountain-engineering-blog</loc>
     <lastmod>${today}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://www.fludio.in/images/musical_fountain_hero.jpg</image:loc>
+      <image:title>Fludio Fountain Engineering Knowledge Base</image:title>
+      <image:caption>82 technical engineering articles on fountain nozzles, DMX512 automation, and hydraulics</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.fludio.in/water-fountain-faqs</loc>
@@ -2104,20 +2278,38 @@ regionalHubs.forEach(hub => {
   </url>`;
 });
 
-// Products with images
+// Products with gallery images AND product demonstration videos
 products.forEach(p => {
   const slug = Fh[p.id] || p.id;
+  const allMedia = PRODUCT_MEDIA[p.id] || [];
+  const mediaImgs = allMedia.filter(m => !m.type || m.type === 'image');
+  const mediaVids = allMedia.filter(m => m.type === 'video' && m.src);
+  const imgs = [];
+  if (p.imageUrl) imgs.push({ src: p.imageUrl, title: p.title });
+  for (const m of mediaImgs) {
+    if (m.src && !imgs.some(x => x.src === m.src) && imgs.length < 8) {
+      imgs.push({ src: m.src, title: m.title || p.title });
+    }
+  }
+  const thumbSrc = imgs[0] ? imgs[0].src : '/images/musical_fountain_hero.jpg';
   sitemapXml += `
   <url>
     <loc>https://www.fludio.in/water-fountain-products/${slug}</loc>
     <lastmod>${today}</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.90</priority>
+    <priority>0.90</priority>${imgs.map(im => `
     <image:image>
-      <image:loc>https://www.fludio.in${p.imageUrl}</image:loc>
-      <image:title>${escapeHtml(p.title)}</image:title>
+      <image:loc>https://www.fludio.in${im.src}</image:loc>
+      <image:title>${escapeHtml(im.title || p.title)}</image:title>
       <image:caption>${escapeHtml(p.description.slice(0, 150))}</image:caption>
-    </image:image>
+    </image:image>`).join('')}${mediaVids.slice(0, 4).map(vid => `
+    <video:video>
+      <video:thumbnail_loc>https://www.fludio.in${thumbSrc}</video:thumbnail_loc>
+      <video:title>${escapeHtml(vid.title || p.title)}</video:title>
+      <video:description>${escapeHtml(p.description.slice(0, 150))}</video:description>
+      <video:content_loc>https://www.fludio.in${vid.src}</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>`).join('')}
   </url>`;
 });
 
