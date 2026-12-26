@@ -5,7 +5,7 @@ import { REGIONAL_HUB_LINKS, SITE } from '@/data/siteConfig';
 
 export function Footer() {
   return (
-    <footer className="w-full bg-[#101713] text-white mt-14 sm:mt-20 pb-[72px] lg:pb-0">
+    <footer className="w-full bg-[#101713] text-white mt-14 sm:mt-20 pb-[72px] md:pb-0">
       {/* Top Editorial Pre-Footer Banner */}
       <div className="w-full px-3 sm:px-8 flex justify-center">
         <div className="w-full max-w-[1376px] border-b border-[#303a33] py-14 sm:py-16 flex flex-col items-center text-center gap-5">
