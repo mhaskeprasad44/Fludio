@@ -23,10 +23,19 @@ extracted_products.json
 extracted_blogs.json
 generate_pages.cjs
 
-# Legacy backup folders
+# Next.js build & static export
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Legacy backup & raw asset folders
 1/
 2/
 dist/
+V2/
+Fountain photo and videos/
+New sites/
 
 # Logs
 *.log

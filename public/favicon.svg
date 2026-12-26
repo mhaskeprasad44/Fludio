@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b3d54"/>
+      <stop offset="55%" stop-color="#082633"/>
+      <stop offset="100%" stop-color="#04151e"/>
+    </linearGradient>
+    <linearGradient id="waveMain" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0077cc"/>
+      <stop offset="55%" stop-color="#00b4e6"/>
+      <stop offset="100%" stop-color="#6ce5ff"/>
+    </linearGradient>
+    <linearGradient id="waveTop" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#38dcff"/>
+      <stop offset="100%" stop-color="#009ae6"/>
+    </linearGradient>
+    <linearGradient id="dotGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6ce5ff"/>
+      <stop offset="100%" stop-color="#00a8d6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Architectural Rounded Square Tile -->
+  <rect x="0" y="0" width="512" height="512" rx="104" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Inner Hairline Highlight -->
+  <rect x="10" y="10" width="492" height="492" rx="94" fill="none" stroke="#9ee4ee" stroke-opacity="0.18" stroke-width="5"/>
+
+  <!-- Sharp Geometric Fludio 'F' Monogram (matching Fludio-Logo-Color.webp) -->
+  <path
+    d="M104 102 H324 C328 102 332 106 332 110 V172 C332 176 328 180 324 180 H194 V232 H300 C304 232 308 236 308 240 V298 C308 302 304 306 300 306 H194 V406 C194 410 190 414 186 414 H104 C100 414 96 410 96 406 V110 C96 106 100 102 104 102 Z"
+    fill="#ffffff"
+  />
+
+  <!-- Signature Fludio Bright Cyan Water Dot (cleanly separated from F) -->
+  <circle cx="384" cy="141" r="34" fill="url(#dotGrad)"/>
+
+  <!-- Signature Fludio Bold Flowing Water Wave Ribbons -->
+  <path
+    d="M224 396 C276 412 336 394 378 346 C400 320 422 304 446 294 C416 334 388 392 332 420 C288 442 246 426 224 396 Z"
+    fill="url(#waveMain)"
+  />
+  <path
+    d="M236 352 C280 364 328 346 364 308 C382 290 400 278 422 272 C394 304 366 346 320 370 C286 388 254 374 236 352 Z"
+    fill="url(#waveTop)"
+  />
+</svg>

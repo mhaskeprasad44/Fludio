@@ -1,0 +1,38 @@
+[
+  {
+    "id": "turnkey",
+    "title": "Turnkey Fountain Projects",
+    "description": "From conceptual design and hydraulic engineering to final installation and synchronized dancing fountain choreography.",
+    "imageUrl": "/images/project_metropol_mumbai.jpg"
+  },
+  {
+    "id": "supply",
+    "title": "Material Supply & Installation",
+    "description": "High-grade components including IP68 304L lighting, precision nozzles, and certified underwater hardware for PAN India deployment.",
+    "imageUrl": "/images/fountain_installation.jpg"
+  },
+  {
+    "id": "consultancy",
+    "title": "Government & Private Fountain Consultancy",
+    "description": "Expert technical schematics, DMX 512 dynamic layouts, and architectural integration planning for government cont. consultants, private developers, and municipal corporations.",
+    "imageUrl": "/images/blueprint_engineering.jpg"
+  },
+  {
+    "id": "dry-deck",
+    "title": "Dry Deck Fountains",
+    "description": "Modern, interactive flush-to-grade dry deck fountains designed for public squares, parks, and retail centers with instant-action solenoid technology.",
+    "imageUrl": "/images/dry_deck_solenoid_jet.jpg"
+  },
+  {
+    "id": "control-panels",
+    "title": "Musical Fountain Control Panels & Software",
+    "description": "High-accuracy DMX 512 control panel manufacturing and customized dancing fountain choreography software designed for perfect synchronization.",
+    "imageUrl": "/images/dmx_control_panel.jpg"
+  },
+  {
+    "id": "aeration",
+    "title": "Lake Aeration Systems",
+    "description": "Sustainable water management solutions designed to maintain ecological balance and clarity in large-scale aquatic environments.",
+    "imageUrl": "/images/floating_lake_aerator.jpg"
+  }
+]

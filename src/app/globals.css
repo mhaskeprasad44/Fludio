@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Clearflow Editorial Layout Palette adapted to Fludio Aquatic Identity */
+  --color-ink: #101713;
+  --color-ink-muted: #5a676c;
+  --color-deep: #082633;
+  --color-accent: #006876;
+  --color-accent-soft: #d9f0f4;
+  --color-hairline: #dde3e6;
+  --color-surface-soft: #f3f6f7;
+  --color-star: #f1b928;
+
+  /* Semantic aliases */
+  --color-primary: #101713;
+  --color-primary-container: #082633;
+  --color-on-primary: #ffffff;
+  --color-primary-fixed: #d9f0f4;
+  --color-primary-fixed-dim: #a9d9fa;
+
+  --color-secondary: #006876;
+  --color-secondary-container: #d9f0f4;
+  --color-on-secondary-container: #082633;
+  --color-secondary-fixed: #9ee4ee;
+
+  --color-background: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-bright: #ffffff;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f3f6f7;
+  --color-surface-container: #f3f6f7;
+  --color-surface-container-high: #e6ecef;
+
+  --color-on-surface: #101713;
+  --color-on-surface-variant: #5a676c;
+  --color-outline-variant: #dde3e6;
+
+  --font-headline: var(--font-schibsted), "Schibsted Grotesk", system-ui, sans-serif;
+  --font-body: var(--font-schibsted), "Schibsted Grotesk", system-ui, sans-serif;
+  --font-sans: var(--font-schibsted), "Schibsted Grotesk", var(--font-inter), system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #ffffff;
+    overflow-x: clip;
+    -webkit-tap-highlight-color: rgba(0, 104, 118, 0.14);
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #101713;
+    font-family: var(--font-schibsted), "Schibsted Grotesk", system-ui, sans-serif;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: #d9f0f4;
+    color: #006876;
+  }
+}
+
+/* Signature Clearflow Inverted Corner Scoops for Hero Bottom-Right Notch */
+.notch-scoop-top {
+  background: radial-gradient(100% 100% at 0 0, transparent 99.5%, #ffffff 100%);
+}
+.notch-scoop-left {
+  background: radial-gradient(100% 100% at 0 0, transparent 99.5%, #ffffff 100%);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
