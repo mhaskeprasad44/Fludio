@@ -46,7 +46,16 @@ function loadHomepageVideos() {
   return list;
 }
 
-const HOSTINGER_HTACCESS = `# Apache / LiteSpeed configuration for Hostinger Static Export (https://www.fludio.in)
+function buildHtaccess() {
+  const legacyAliases = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/legacyAliases.json'), 'utf8'));
+  const aliasRedirects = Object.entries(legacyAliases)
+    .map(
+      ([oldSlug, canonicalSlug]) =>
+        `  RewriteRule ^water-fountain-products/${oldSlug.replace(/\./g, '\\.')}/?$ https://www.fludio.in/water-fountain-products/${canonicalSlug}/ [L,R=301,NC]`
+    )
+    .join('\n');
+
+  return `# Apache / LiteSpeed configuration for Hostinger Static Export (https://www.fludio.in)
 Options -Indexes
 DirectoryIndex index.html
 ErrorDocument 404 /404.html
@@ -55,21 +64,24 @@ ErrorDocument 404 /404.html
   RewriteEngine On
   RewriteBase /
 
-  # Force HTTPS and canonical www host (fludio.in -> www.fludio.in)
+  # 1. Force HTTPS and canonical www host (fludio.in -> www.fludio.in)
   RewriteCond %{HTTPS} !=on [OR]
   RewriteCond %{HTTP_HOST} ^fludio\\.in$ [NC]
   RewriteRule ^ https://www.fludio.in%{REQUEST_URI} [L,R=301]
 
-  # Block direct access to any raw non-public source folders if present
+  # 2. Block direct access to any raw non-public source folders if present
   RewriteRule ^Fountain\\ photo\\ and\\ videos(/.*)?$ - [F,L,NC]
   RewriteRule ^New\\ sites(/.*)?$ - [F,L,NC]
 
-  # Serve clean URLs directly from directory/index.html without 301 trailing-slash redirect
+  # 3. 301 redirect legacy product aliases directly to canonical URLs (prevents GSC duplicate/alternate warnings)
+${aliasRedirects}
+
+  # 4. Enforce canonical trailing slash on all static page directories (matches Next.js trailingSlash: true + canonical + sitemap)
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteCond %{REQUEST_FILENAME}/index.html -f
-  RewriteRule ^(.*[^/])$ $1/index.html [L]
+  RewriteRule ^(.*[^/])$ https://www.fludio.in/$1/ [L,R=301]
 
-  # Serve existing files directly
+  # 5. Serve existing files directly
   RewriteCond %{REQUEST_FILENAME} -f
   RewriteRule ^ - [L]
 </IfModule>
@@ -117,6 +129,7 @@ ErrorDocument 404 /404.html
   </FilesMatch>
 </IfModule>
 `;
+}
 
 function buildSitemap() {
   const products = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/products.json'), 'utf8'));
@@ -133,11 +146,12 @@ function buildSitemap() {
   let videoCount = 0;
 
   const addUrl = ({ loc, changefreq = 'monthly', priority = '0.8', images = [], videos = [] }) => {
+    const normalizedLoc = loc.endsWith('/') ? loc : `${loc}/`;
     const seenImgs = new Set();
     const seenVids = new Set();
     const lines = [
       '  <url>',
-      `    <loc>${xmlEscape(loc)}</loc>`,
+      `    <loc>${xmlEscape(normalizedLoc)}</loc>`,
       `    <lastmod>${TODAY}</lastmod>`,
       `    <changefreq>${changefreq}</changefreq>`,
       `    <priority>${priority}</priority>`,
@@ -284,6 +298,7 @@ if (!fs.existsSync(OUT_DIR)) {
   process.exit(1);
 }
 
+const HOSTINGER_HTACCESS = buildHtaccess();
 fs.writeFileSync(path.join(OUT_DIR, '.htaccess'), HOSTINGER_HTACCESS, 'utf8');
 fs.writeFileSync(path.join(ROOT, '.htaccess'), HOSTINGER_HTACCESS, 'utf8');
 

@@ -102,12 +102,16 @@ export function breadcrumbSchema(items: { name: string; url: string }[]) {
   return {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
-    itemListElement: items.map((item, idx) => ({
-      '@type': 'ListItem',
-      position: idx + 1,
-      name: item.name,
-      item: item.url.startsWith('http') ? item.url : `${SITE.url}${item.url}`,
-    })),
+    itemListElement: items.map((item, idx) => {
+      const full = item.url.startsWith('http') ? item.url : `${SITE.url}${item.url}`;
+      const canonical = full.endsWith('/') ? full : `${full}/`;
+      return {
+        '@type': 'ListItem',
+        position: idx + 1,
+        name: item.name,
+        item: canonical,
+      };
+    }),
   };
 }
 

@@ -7,21 +7,39 @@ ErrorDocument 404 /404.html
   RewriteEngine On
   RewriteBase /
 
-  # Force HTTPS and canonical www host (fludio.in -> www.fludio.in)
+  # 1. Force HTTPS and canonical www host (fludio.in -> www.fludio.in)
   RewriteCond %{HTTPS} !=on [OR]
   RewriteCond %{HTTP_HOST} ^fludio\.in$ [NC]
   RewriteRule ^ https://www.fludio.in%{REQUEST_URI} [L,R=301]
 
-  # Block direct access to any raw non-public source folders if present
+  # 2. Block direct access to any raw non-public source folders if present
   RewriteRule ^Fountain\ photo\ and\ videos(/.*)?$ - [F,L,NC]
   RewriteRule ^New\ sites(/.*)?$ - [F,L,NC]
 
-  # Serve clean URLs directly from directory/index.html without 301 trailing-slash redirect
+  # 3. 301 redirect legacy product aliases directly to canonical URLs (prevents GSC duplicate/alternate warnings)
+  RewriteRule ^water-fountain-products/precision-comet-fountain-nozzles/?$ https://www.fludio.in/water-fountain-products/comet-single-jet-precision-nozzle/ [L,R=301,NC]
+  RewriteRule ^water-fountain-products/frothy-foam-geyser-fountain-jets/?$ https://www.fludio.in/water-fountain-products/frothy-foam-geyser-fountain/ [L,R=301,NC]
+  RewriteRule ^water-fountain-products/stainless-steel-ring-fountain-manifolds/?$ https://www.fludio.in/water-fountain-products/stainless-steel-ring-fountain-manifold/ [L,R=301,NC]
+  RewriteRule ^water-fountain-products/mushroom-bell-dome-water-fountain/?$ https://www.fludio.in/water-fountain-products/mushroom-bell-dome-fountain/ [L,R=301,NC]
+  RewriteRule ^water-fountain-products/center-shooter-high-thrust-fountain-jet/?$ https://www.fludio.in/water-fountain-products/center-shooter-high-thrust-jet/ [L,R=301,NC]
+  RewriteRule ^water-fountain-products/fan-jet-wide-angle-fountain-nozzle/?$ https://www.fludio.in/water-fountain-products/fan-jet-wide-angle-nozzle/ [L,R=301,NC]
+  RewriteRule ^water-fountain-products/cascade-frothy-column-fountain-nozzle/?$ https://www.fludio.in/water-fountain-products/cascade-frothy-column-nozzle/ [L,R=301,NC]
+  RewriteRule ^water-fountain-products/butterfly-pattern-architectural-nozzle/?$ https://www.fludio.in/water-fountain-products/butterfly-pattern-fountain-nozzle/ [L,R=301,NC]
+  RewriteRule ^water-fountain-products/flower-blossom-multi-tier-fountain-nozzle/?$ https://www.fludio.in/water-fountain-products/flower-bloom-tiered-nozzle/ [L,R=301,NC]
+  RewriteRule ^water-fountain-products/high-pressure-cooling-mist-fog-fountain/?$ https://www.fludio.in/water-fountain-products/high-pressure-mist-cooling-fountain/ [L,R=301,NC]
+  RewriteRule ^water-fountain-products/high-pressure-arc-water-screen-system/?$ https://www.fludio.in/water-fountain-products/water-screen-projection/ [L,R=301,NC]
+  RewriteRule ^water-fountain-products/water-screen-multimedia-video-projection/?$ https://www.fludio.in/water-fountain-products/water-screen-projection/ [L,R=301,NC]
+  RewriteRule ^water-fountain-products/solar-powered-floating-lake-aerator/?$ https://www.fludio.in/water-fountain-products/solar-floating-lake-aerator/ [L,R=301,NC]
+  RewriteRule ^water-fountain-products/fiber-frp-decorative-tiered-fountain/?$ https://www.fludio.in/water-fountain-products/fiber-frp-decorative-fountain/ [L,R=301,NC]
+  RewriteRule ^water-fountain-products/decorative-landscape-ambient-lighting/?$ https://www.fludio.in/water-fountain-products/decorative-landscape-ambient-led-lighting/ [L,R=301,NC]
+  RewriteRule ^water-fountain-products/sequencing-wave-chaser-fountain-system/?$ https://www.fludio.in/water-fountain-products/sequencing-wave-chaser-fountain/ [L,R=301,NC]
+
+  # 4. Enforce canonical trailing slash on all static page directories (matches Next.js trailingSlash: true + canonical + sitemap)
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteCond %{REQUEST_FILENAME}/index.html -f
-  RewriteRule ^(.*[^/])$ $1/index.html [L]
+  RewriteRule ^(.*[^/])$ https://www.fludio.in/$1/ [L,R=301]
 
-  # Serve existing files directly
+  # 5. Serve existing files directly
   RewriteCond %{REQUEST_FILENAME} -f
   RewriteRule ^ - [L]
 </IfModule>
