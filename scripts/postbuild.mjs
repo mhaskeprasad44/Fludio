@@ -48,7 +48,7 @@ function loadHomepageVideos() {
 
 const HOSTINGER_HTACCESS = `# Apache / LiteSpeed configuration for Hostinger Static Export (https://www.fludio.in)
 Options -Indexes
-DirectorySlash Off
+DirectoryIndex index.html
 ErrorDocument 404 /404.html
 
 <IfModule mod_rewrite.c>
