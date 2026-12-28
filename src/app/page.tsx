@@ -75,7 +75,7 @@ export default function HomePage() {
       title: 'Complete Fountain Projects',
       desc: 'End-to-end fountain design, piping, waterproof LED lighting, and music-synced dancing water shows built from start to finish.',
       href: '/fountain-design-installation-services',
-      image: '/images/project_metropol_mumbai.jpg',
+      image: '/images/realtime-products/fludio-high-volume-aerator-fountain-nozzle-06.jpeg',
     },
     {
       num: '02',
@@ -84,7 +84,7 @@ export default function HomePage() {
       title: 'Material Supply & Installation',
       desc: 'Rust-proof stainless steel nozzles, waterproof IP68 underwater lights, pumps, and fittings supplied and installed across India.',
       href: '/water-fountain-products',
-      image: '/images/fountain_installation.jpg',
+      image: '/images/realtime-products/fludio-fountain-engineering-on-site-installation-pune-06.jpeg',
     },
     {
       num: '03',
@@ -93,7 +93,7 @@ export default function HomePage() {
       title: 'Government & Private Fountain Consultancy',
       desc: 'Complete water layout drawings, pump sizing, and technical planning for government projects, builders, architects, and municipal gardens.',
       href: '/fountain-design-installation-services',
-      image: '/images/blueprint_engineering.jpg',
+      image: '/images/realtime-products/fludio-fountain-engineering-on-site-installation-pune-01.jpeg',
     },
     {
       num: '04',
@@ -111,7 +111,7 @@ export default function HomePage() {
       title: 'Musical Fountain Control Panels & Software',
       desc: 'Smart DMX 512 control panels built with trusted Siemens and Schneider parts so your fountain water and lights dance smoothly to any music.',
       href: '/water-fountain-products/dmx512-musical-fountain-control-panel',
-      image: '/images/dmx_control_panel.jpg',
+      image: '/images/realtime-products/fludio-fountain-electrical-automation-panel-plc-vfd-01.jpeg',
     },
     {
       num: '06',
@@ -120,7 +120,7 @@ export default function HomePage() {
       title: 'Lake Aeration Systems',
       desc: 'Floating and solar-powered lake aerators that add fresh oxygen to lakes and ponds, keeping water clean, clear, and odour-free.',
       href: '/water-fountain-products/floating-lake-aerator-series',
-      image: '/images/floating_lake_aerator.jpg',
+      image: '/images/realtime-products/fludio-high-volume-aerator-fountain-nozzle-03.jpeg',
     },
   ];
 
@@ -691,8 +691,8 @@ export default function HomePage() {
         <div className="lg:col-span-6 order-1 lg:order-2">
           <div className="rounded-[24px] sm:rounded-[34px] overflow-hidden bg-[#082633] h-[360px] sm:h-[480px] lg:h-[520px]">
             <img
-              src="/images/fountain_underwater_light.jpg"
-              alt="Fludio IP68 304L Stainless Steel Underwater LED Spotlight"
+              src="/images/video-posters/interactive-sub-surface-jets.webp"
+              alt="Fludio Interactive Dry Deck Plaza Fountain with Waterproof IP68 Stainless Steel RGBW Underwater LED Lights"
               width={680}
               height={540}
               loading="lazy"
@@ -929,8 +929,8 @@ export default function HomePage() {
         {/* Left Dark Photo Contact Card (framer-okts2k) */}
         <div className="relative rounded-[22px] overflow-hidden min-h-[400px] sm:min-h-[480px] lg:min-h-[600px] p-6 sm:p-10 flex flex-col justify-between text-white bg-[#082633]">
           <img
-            src="/images/project_metropol_mumbai.jpg"
-            alt="Fludio Water Solutions Turnkey Installation"
+            src="/images/realtime-products/fludio-amenora-township-pune-water-fountain-project-17.jpeg"
+            alt="Fludio Water Solutions Turnkey Musical Fountain Installation in Pune"
             width={600}
             height={640}
             loading="lazy"

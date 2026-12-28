@@ -196,7 +196,8 @@ function buildSitemap() {
       { loc: '/images/process/step-3-pune-factory-manufacturing.webp', title: 'Fludio Pune SS304L Fountain Factory Manufacturing' },
       { loc: '/images/process/step-4-installation-handover.webp', title: 'All-India Water Fountain Installation and Handover' },
       { loc: '/images/process/step-5-maintenance-spare-parts.webp', title: 'Musical Fountain Control Panel Maintenance and Spare Parts' },
-      { loc: '/images/fountain_underwater_light.jpg', title: 'IP68 Waterproof Stainless Steel Underwater LED Light' },
+      { loc: '/images/video-posters/interactive-sub-surface-jets.webp', title: 'Interactive Dry Deck Plaza Fountain with Waterproof IP68 Stainless Steel Underwater LED Lights' },
+      { loc: '/images/realtime-products/fludio-high-volume-aerator-fountain-nozzle-03.jpeg', title: 'Fludio Floating Lake Aeration System in India' },
     ],
     videos: homepageVideos.map((v) => ({
       thumbnailLoc: v.poster,

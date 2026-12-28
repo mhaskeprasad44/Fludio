@@ -19,7 +19,7 @@ export function CardImageSlider({
   videoCount = 0,
 }: CardImageSliderProps) {
   const safeImages = images.filter(Boolean);
-  const list = safeImages.length > 0 ? safeImages : ['/images/fountain_underwater_light.jpg'];
+  const list = safeImages.length > 0 ? safeImages : ['/images/realtime-products/fludio-ip68-304l-submersible-underwater-led-fountain-light-01.jpeg'];
   const [idx, setIdx] = useState(0);
 
   const prev = (e: React.MouseEvent) => {
