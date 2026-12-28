@@ -130,15 +130,18 @@ export function Footer() {
             <Link href="/water-fountain-faqs" className="hover:text-white transition-colors">
               FAQs
             </Link>
-            <a
-              href="https://inranktech.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 text-[#9ee4ee] hover:text-white transition-colors"
-            >
-              <span>Inrank Tech</span>
-              <ExternalLink className="w-3 h-3" aria-hidden="true" />
-            </a>
+            <span className="inline-flex items-center gap-1 text-white/65">
+              <span>Designed and developed by</span>
+              <a
+                href="https://inranktech.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-[#9ee4ee] hover:text-white font-medium transition-colors"
+              >
+                <span>Inrank Tech</span>
+                <ExternalLink className="w-3 h-3" aria-hidden="true" />
+              </a>
+            </span>
           </div>
         </div>
       </div>
