@@ -4,7 +4,6 @@ import './globals.css';
 import { Navbar } from '@/components/Navbar';
 import { Footer } from '@/components/Footer';
 import { MobileQuickBar } from '@/components/MobileQuickBar';
-import { AnalyticsDeferred } from '@/components/AnalyticsDeferred';
 import { SITE } from '@/data/siteConfig';
 
 export const viewport: Viewport = {
@@ -113,6 +112,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" dir="ltr" className={`${schibsted.variable} ${inter.variable}`}>
       <head>
+        {/* Google Tag Manager */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${SITE.gtmId}');`,
+          }}
+        />
+        {/* End Google Tag Manager */}
+
         {/* Google tag (gtag.js) - Google Analytics 4 */}
         <script
           async
@@ -120,14 +127,17 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
         <script
           dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-              gtag('config', '${SITE.ga4Id}', { send_page_view: true });
-            `,
+            __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${SITE.ga4Id}',{send_page_view:true});`,
           }}
         />
+
+        {/* Microsoft Clarity */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","${SITE.clarityId}");`,
+          }}
+        />
+        {/* End Microsoft Clarity */}
       </head>
       <body className="min-h-screen flex flex-col bg-white text-[#101713]">
         <noscript>
@@ -142,7 +152,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main className="flex-grow flex flex-col items-center w-full bg-white">{children}</main>
         <Footer />
         <MobileQuickBar />
-        <AnalyticsDeferred />
       </body>
     </html>
   );
