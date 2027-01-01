@@ -13,8 +13,10 @@ declare global {
 }
 
 /**
- * Loads GTM, GA4, and Microsoft Clarity lazily after first user interaction
- * or browser idle so initial LCP, FCP, and TBT remain unaffected.
+ * Loads Google Tag Manager and Microsoft Clarity lazily after first user
+ * interaction or browser idle so initial LCP, FCP, and TBT remain unaffected.
+ * GA4 (gtag.js) is loaded directly in <head> via layout.tsx so Google tag
+ * verification and page_view tracking work immediately on every page.
  */
 export function AnalyticsDeferred() {
   useEffect(() => {
@@ -31,17 +33,6 @@ export function AnalyticsDeferred() {
       gtmScript.async = true;
       gtmScript.src = `https://www.googletagmanager.com/gtm.js?id=${SITE.gtmId}`;
       document.head.appendChild(gtmScript);
-
-      // GA4 gtag.js
-      const gaScript = document.createElement('script');
-      gaScript.async = true;
-      gaScript.src = `https://www.googletagmanager.com/gtag/js?id=${SITE.ga4Id}`;
-      document.head.appendChild(gaScript);
-      window.gtag = function gtag(...args: unknown[]) {
-        window.dataLayer?.push(args as unknown as Record<string, unknown>);
-      };
-      window.gtag('js', new Date());
-      window.gtag('config', SITE.ga4Id, { send_page_view: true });
 
       // Microsoft Clarity
       (function (

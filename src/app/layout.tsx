@@ -112,6 +112,23 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" dir="ltr" className={`${schibsted.variable} ${inter.variable}`}>
+      <head>
+        {/* Google tag (gtag.js) - Google Analytics 4 */}
+        <script
+          async
+          src={`https://www.googletagmanager.com/gtag/js?id=${SITE.ga4Id}`}
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+              gtag('config', '${SITE.ga4Id}', { send_page_view: true });
+            `,
+          }}
+        />
+      </head>
       <body className="min-h-screen flex flex-col bg-white text-[#101713]">
         <noscript>
           <iframe
